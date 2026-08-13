@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+
+  --cg-color-page: #f7fafc;
+  --cg-color-surface: #fff;
+  --cg-color-ink: #07162f;
+  --cg-color-navy: #0b1f4b;
+  --cg-color-navy-hover: #102a63;
+  --cg-color-mint: #11d7b0;
+  --cg-color-mint-strong: #0b8f76;
+  --cg-color-amber: #f59e0b;
+  --cg-color-coral: #f97066;
+  --cg-color-info: #175cd3;
+  --cg-color-success: #067647;
+  --cg-color-warning: #b45309;
+  --cg-color-danger: #b42318;
+  --cg-color-muted: #475569;
+  --cg-color-border: #cbd5e1;
+  --cg-color-focus: #175cd3;
+  --cg-color-overlay: rgb(7 22 47 / 48%);
+  --cg-color-on-navy: #f7fafc;
+  --cg-color-subtle: #eef4f8;
+  --cg-font-sans: 'Atkinson Hyperlegible', 'Segoe UI', sans-serif;
+  --cg-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --cg-space-1: 0.25rem;
+  --cg-space-2: 0.5rem;
+  --cg-space-3: 0.75rem;
+  --cg-space-4: 1rem;
+  --cg-space-5: 1.5rem;
+  --cg-space-6: 2rem;
+  --cg-space-7: 3rem;
+  --cg-space-8: 4rem;
+  --cg-radius-1: 0.25rem;
+  --cg-radius-2: 0.5rem;
+  --cg-radius-3: 0.75rem;
+  --cg-radius-4: 1rem;
+  --cg-radius-5: 1.5rem;
+  --cg-radius-pill: 999px;
+  --cg-border-1: 1px;
+  --cg-border-2: 2px;
+  --cg-focus-ring: 3px;
+  --cg-target: 2.75rem;
+  --cg-z-base: 0;
+  --cg-z-sticky: 20;
+  --cg-z-dropdown: 40;
+  --cg-z-modal: 60;
+  --cg-z-toast: 80;
+  --cg-shadow-xs: 0 1px 2px rgb(7 22 47 / 8%);
+  --cg-shadow-card: 0 8px 24px rgb(7 22 47 / 8%);
+  --cg-shadow-raised: 0 12px 32px rgb(7 22 47 / 12%);
+  --cg-shadow-overlay: 0 24px 48px rgb(7 22 47 / 20%);
+  --cg-duration-instant: 0ms;
+  --cg-duration-fast: 120ms;
+  --cg-duration-standard: 200ms;
+  --cg-content: 72rem;
+  --cg-readable: 42rem;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --cg-color-page: #07162f;
+  --cg-color-surface: #0f274c;
+  --cg-color-ink: #f7fafc;
+  --cg-color-navy: #11d7b0;
+  --cg-color-navy-hover: #8ef0dc;
+  --cg-color-on-navy: #07162f;
+  --cg-color-muted: #cbd5e1;
+  --cg-color-border: #334155;
+  --cg-color-subtle: #102a63;
+  --cg-color-overlay: rgb(0 0 0 / 64%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --cg-duration-fast: 0ms;
+    --cg-duration-standard: 0ms;
+  }
+}

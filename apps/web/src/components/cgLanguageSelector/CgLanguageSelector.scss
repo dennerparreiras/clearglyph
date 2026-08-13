@@ -1,0 +1,11 @@
+.cg-language-selector {
+  display: flex;
+  flex-direction: column;
+  gap: var(--cg-space-1);
+  color: inherit;
+}
+
+.cg-language-selector select {
+  min-block-size: var(--cg-target);
+  min-inline-size: 10rem;
+}

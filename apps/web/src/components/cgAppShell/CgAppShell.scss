@@ -1,0 +1,26 @@
+.cg-app-shell {
+  min-block-size: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.cg-app-shell__skip {
+  position: absolute;
+  inset-block-start: var(--cg-space-2);
+  inset-inline-start: var(--cg-space-2);
+  z-index: var(--cg-z-toast);
+  padding: var(--cg-space-2);
+  background: var(--cg-color-surface);
+  transform: translateY(-200%);
+}
+
+.cg-app-shell__skip:focus {
+  transform: none;
+}
+
+.cg-app-shell__main {
+  flex: 1;
+  width: min(100%, var(--cg-content));
+  margin-inline: auto;
+  padding: var(--cg-space-4);
+}

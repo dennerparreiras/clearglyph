@@ -1,0 +1,27 @@
+.cg-finding-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--cg-space-2);
+}
+
+.cg-finding-list__item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-block-size: var(--cg-target);
+  padding: var(--cg-space-2);
+  border: var(--cg-border-1) solid var(--cg-color-border);
+  border-radius: var(--cg-radius-2);
+  background: var(--cg-color-surface);
+  text-align: start;
+  cursor: pointer;
+}
+
+.cg-finding-list__item--selected {
+  border-width: var(--cg-border-2);
+  border-color: var(--cg-color-navy);
+}

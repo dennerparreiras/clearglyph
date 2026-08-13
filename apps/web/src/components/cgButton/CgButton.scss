@@ -1,0 +1,39 @@
+.cg-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: var(--cg-target);
+  min-block-size: var(--cg-target);
+  padding-block: var(--cg-space-2);
+  padding-inline: var(--cg-space-4);
+  border: var(--cg-border-1) solid var(--cg-color-border);
+  border-radius: var(--cg-radius-2);
+  background-color: var(--cg-color-surface);
+  color: var(--cg-color-ink);
+  cursor: pointer;
+}
+
+.cg-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.cg-button--primary {
+  background-color: var(--cg-color-navy);
+  border-color: var(--cg-color-navy);
+  color: var(--cg-color-on-navy);
+}
+
+.cg-button--danger {
+  background-color: var(--cg-color-danger);
+  border-color: var(--cg-color-danger);
+  color: #fff;
+}
+
+.cg-button--ghost {
+  background-color: transparent;
+}
+
+.cg-button--busy {
+  cursor: progress;
+}

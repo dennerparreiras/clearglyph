@@ -1,0 +1,12 @@
+.cg-privacy-notice {
+  padding: var(--cg-space-4);
+  border: var(--cg-border-1) solid var(--cg-color-border);
+  border-radius: var(--cg-radius-3);
+  background-color: var(--cg-color-surface);
+  max-inline-size: var(--cg-readable);
+}
+
+.cg-privacy-notice h2 {
+  margin-block: 0 var(--cg-space-2);
+  font-size: 1.125rem;
+}

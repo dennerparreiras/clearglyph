@@ -1,0 +1,9 @@
+.cg-icon-button {
+  inline-size: var(--cg-target);
+  block-size: var(--cg-target);
+  border: var(--cg-border-1) solid var(--cg-color-border);
+  border-radius: var(--cg-radius-2);
+  background-color: var(--cg-color-surface);
+  color: var(--cg-color-ink);
+  cursor: pointer;
+}

@@ -1,0 +1,12 @@
+.cg-diff-preview-dialog {
+  width: min(100%, 36rem);
+  padding: var(--cg-space-4);
+  border: var(--cg-border-1) solid var(--cg-color-border);
+  border-radius: var(--cg-radius-3);
+}
+
+.cg-diff-preview-dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cg-space-2);
+}

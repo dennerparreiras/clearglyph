@@ -1,0 +1,12 @@
+.cg-disclosure {
+  margin-block: var(--cg-space-3);
+}
+
+.cg-disclosure summary {
+  min-block-size: var(--cg-target);
+  cursor: pointer;
+}
+
+.cg-disclosure__body {
+  padding-block: var(--cg-space-2);
+}
