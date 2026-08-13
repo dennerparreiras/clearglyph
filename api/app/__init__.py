@@ -1,0 +1,1 @@
+"""ClearGlyph FastAPI application package."""
