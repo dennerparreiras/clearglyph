@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ClearGlyph Unicode fixture corpus",
+  "type": "object",
+  "required": ["unicodeVersion", "fixtures"],
+  "properties": {
+    "unicodeVersion": { "type": "string" },
+    "fixtures": { "type": "array" }
+  }
+}

@@ -1,0 +1,3210 @@
+{
+  "schemaVersion": 1,
+  "unicodeVersion": "17.0.0",
+  "generatorVersion": "1.0.0",
+  "generatedAt": "2026-08-13T00:48:10+00:00",
+  "mode": "offline-official-ranges",
+  "sources": [
+    {
+      "name": "Unicode Standard 17.0.0",
+      "url": "https://www.unicode.org/versions/Unicode17.0.0/",
+      "license": "Unicode License v3"
+    },
+    {
+      "name": "DerivedCoreProperties.txt Default_Ignorable_Code_Point",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/DerivedCoreProperties.txt",
+      "license": "Unicode License v3"
+    },
+    {
+      "name": "UTS #39 curated confusable samples",
+      "url": "https://www.unicode.org/reports/tr39/",
+      "license": "Unicode License v3"
+    }
+  ],
+  "namedCodePoints": {
+    "0000": {
+      "codePoint": 0,
+      "hex": "0000",
+      "name": "NULL",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0001": {
+      "codePoint": 1,
+      "hex": "0001",
+      "name": "START OF HEADING",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0008": {
+      "codePoint": 8,
+      "hex": "0008",
+      "name": "BACKSPACE",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0009": {
+      "codePoint": 9,
+      "hex": "0009",
+      "name": "CHARACTER TABULATION",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "info",
+      "defaultDisposition": "preserve",
+      "bidiClass": "S",
+      "defaultIgnorable": false
+    },
+    "000A": {
+      "codePoint": 10,
+      "hex": "000A",
+      "name": "LINE FEED",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "info",
+      "defaultDisposition": "preserve",
+      "bidiClass": "B",
+      "defaultIgnorable": false
+    },
+    "000B": {
+      "codePoint": 11,
+      "hex": "000B",
+      "name": "LINE TABULATION",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "medium",
+      "defaultDisposition": "remove",
+      "bidiClass": "S",
+      "defaultIgnorable": false
+    },
+    "000C": {
+      "codePoint": 12,
+      "hex": "000C",
+      "name": "FORM FEED",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "medium",
+      "defaultDisposition": "remove",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "000D": {
+      "codePoint": 13,
+      "hex": "000D",
+      "name": "CARRIAGE RETURN",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "info",
+      "defaultDisposition": "preserve",
+      "bidiClass": "B",
+      "defaultIgnorable": false
+    },
+    "001B": {
+      "codePoint": 27,
+      "hex": "001B",
+      "name": "CONTROL-001B",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "007F": {
+      "codePoint": 127,
+      "hex": "007F",
+      "name": "DELETE",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0085": {
+      "codePoint": 133,
+      "hex": "0085",
+      "name": "NEXT LINE",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "medium",
+      "defaultDisposition": "remove",
+      "bidiClass": "B",
+      "defaultIgnorable": false
+    },
+    "00A0": {
+      "codePoint": 160,
+      "hex": "00A0",
+      "name": "NO-BREAK SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "CS",
+      "defaultIgnorable": false
+    },
+    "00AD": {
+      "codePoint": 173,
+      "hex": "00AD",
+      "name": "SOFT HYPHEN",
+      "generalCategory": "Cf",
+      "findingCategory": "softHyphen",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "034F": {
+      "codePoint": 847,
+      "hex": "034F",
+      "name": "COMBINING GRAPHEME JOINER",
+      "generalCategory": "Mn",
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "061C": {
+      "codePoint": 1564,
+      "hex": "061C",
+      "name": "ARABIC LETTER MARK",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "AL",
+      "defaultIgnorable": true
+    },
+    "1680": {
+      "codePoint": 5760,
+      "hex": "1680",
+      "name": "OGHAM SPACE MARK",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "180E": {
+      "codePoint": 6158,
+      "hex": "180E",
+      "name": "MONGOLIAN VOWEL SEPARATOR",
+      "generalCategory": "Cf",
+      "findingCategory": "defaultIgnorable",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "2000": {
+      "codePoint": 8192,
+      "hex": "2000",
+      "name": "EN QUAD",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2001": {
+      "codePoint": 8193,
+      "hex": "2001",
+      "name": "EM QUAD",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2002": {
+      "codePoint": 8194,
+      "hex": "2002",
+      "name": "EN SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2003": {
+      "codePoint": 8195,
+      "hex": "2003",
+      "name": "EM SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2004": {
+      "codePoint": 8196,
+      "hex": "2004",
+      "name": "THREE-PER-EM SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2005": {
+      "codePoint": 8197,
+      "hex": "2005",
+      "name": "FOUR-PER-EM SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2006": {
+      "codePoint": 8198,
+      "hex": "2006",
+      "name": "SIX-PER-EM SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2007": {
+      "codePoint": 8199,
+      "hex": "2007",
+      "name": "FIGURE SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2008": {
+      "codePoint": 8200,
+      "hex": "2008",
+      "name": "PUNCTUATION SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2009": {
+      "codePoint": 8201,
+      "hex": "2009",
+      "name": "THIN SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "200A": {
+      "codePoint": 8202,
+      "hex": "200A",
+      "name": "HAIR SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "200B": {
+      "codePoint": 8203,
+      "hex": "200B",
+      "name": "ZERO WIDTH SPACE",
+      "generalCategory": "Cf",
+      "findingCategory": "zeroWidthFormatting",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "200C": {
+      "codePoint": 8204,
+      "hex": "200C",
+      "name": "ZERO WIDTH NON-JOINER",
+      "generalCategory": "Cf",
+      "findingCategory": "joinControl",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "200D": {
+      "codePoint": 8205,
+      "hex": "200D",
+      "name": "ZERO WIDTH JOINER",
+      "generalCategory": "Cf",
+      "findingCategory": "joinControl",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "200E": {
+      "codePoint": 8206,
+      "hex": "200E",
+      "name": "LEFT-TO-RIGHT MARK",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "L",
+      "defaultIgnorable": true
+    },
+    "200F": {
+      "codePoint": 8207,
+      "hex": "200F",
+      "name": "RIGHT-TO-LEFT MARK",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "R",
+      "defaultIgnorable": true
+    },
+    "2028": {
+      "codePoint": 8232,
+      "hex": "2028",
+      "name": "LINE SEPARATOR",
+      "generalCategory": "Zl",
+      "findingCategory": "unusualSpace",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2029": {
+      "codePoint": 8233,
+      "hex": "2029",
+      "name": "PARAGRAPH SEPARATOR",
+      "generalCategory": "Zp",
+      "findingCategory": "unusualSpace",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "B",
+      "defaultIgnorable": false
+    },
+    "202A": {
+      "codePoint": 8234,
+      "hex": "202A",
+      "name": "LEFT-TO-RIGHT EMBEDDING",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "LRE",
+      "defaultIgnorable": true
+    },
+    "202B": {
+      "codePoint": 8235,
+      "hex": "202B",
+      "name": "RIGHT-TO-LEFT EMBEDDING",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "RLE",
+      "defaultIgnorable": true
+    },
+    "202C": {
+      "codePoint": 8236,
+      "hex": "202C",
+      "name": "POP DIRECTIONAL FORMATTING",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "PDF",
+      "defaultIgnorable": true
+    },
+    "202D": {
+      "codePoint": 8237,
+      "hex": "202D",
+      "name": "LEFT-TO-RIGHT OVERRIDE",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "LRO",
+      "defaultIgnorable": true
+    },
+    "202E": {
+      "codePoint": 8238,
+      "hex": "202E",
+      "name": "RIGHT-TO-LEFT OVERRIDE",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "RLO",
+      "defaultIgnorable": true
+    },
+    "202F": {
+      "codePoint": 8239,
+      "hex": "202F",
+      "name": "NARROW NO-BREAK SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "CS",
+      "defaultIgnorable": false
+    },
+    "205F": {
+      "codePoint": 8287,
+      "hex": "205F",
+      "name": "MEDIUM MATHEMATICAL SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "2060": {
+      "codePoint": 8288,
+      "hex": "2060",
+      "name": "WORD JOINER",
+      "generalCategory": "Cf",
+      "findingCategory": "zeroWidthFormatting",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "2061": {
+      "codePoint": 8289,
+      "hex": "2061",
+      "name": "FUNCTION APPLICATION",
+      "generalCategory": "Cf",
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "2062": {
+      "codePoint": 8290,
+      "hex": "2062",
+      "name": "INVISIBLE TIMES",
+      "generalCategory": "Cf",
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "2063": {
+      "codePoint": 8291,
+      "hex": "2063",
+      "name": "INVISIBLE SEPARATOR",
+      "generalCategory": "Cf",
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "2064": {
+      "codePoint": 8292,
+      "hex": "2064",
+      "name": "INVISIBLE PLUS",
+      "generalCategory": "Cf",
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "2066": {
+      "codePoint": 8294,
+      "hex": "2066",
+      "name": "LEFT-TO-RIGHT ISOLATE",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "LRI",
+      "defaultIgnorable": true
+    },
+    "2067": {
+      "codePoint": 8295,
+      "hex": "2067",
+      "name": "RIGHT-TO-LEFT ISOLATE",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "RLI",
+      "defaultIgnorable": true
+    },
+    "2068": {
+      "codePoint": 8296,
+      "hex": "2068",
+      "name": "FIRST STRONG ISOLATE",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "FSI",
+      "defaultIgnorable": true
+    },
+    "2069": {
+      "codePoint": 8297,
+      "hex": "2069",
+      "name": "POP DIRECTIONAL ISOLATE",
+      "generalCategory": "Cf",
+      "findingCategory": "bidiControl",
+      "severity": "high",
+      "defaultDisposition": "review",
+      "bidiClass": "PDI",
+      "defaultIgnorable": true
+    },
+    "3000": {
+      "codePoint": 12288,
+      "hex": "3000",
+      "name": "IDEOGRAPHIC SPACE",
+      "generalCategory": "Zs",
+      "findingCategory": "unusualSpace",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "WS",
+      "defaultIgnorable": false
+    },
+    "FEFF": {
+      "codePoint": 65279,
+      "hex": "FEFF",
+      "name": "ZERO WIDTH NO-BREAK SPACE",
+      "generalCategory": "Cf",
+      "findingCategory": "zeroWidthFormatting",
+      "severity": "medium",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "FFFD": {
+      "codePoint": 65533,
+      "hex": "FFFD",
+      "name": "REPLACEMENT CHARACTER",
+      "generalCategory": "So",
+      "findingCategory": "invalidUtf16",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "ON",
+      "defaultIgnorable": false
+    },
+    "E007F": {
+      "codePoint": 917631,
+      "hex": "E007F",
+      "name": "CANCEL TAG",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "0002": {
+      "codePoint": 2,
+      "hex": "0002",
+      "name": "CONTROL-0002",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0003": {
+      "codePoint": 3,
+      "hex": "0003",
+      "name": "CONTROL-0003",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0004": {
+      "codePoint": 4,
+      "hex": "0004",
+      "name": "CONTROL-0004",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0005": {
+      "codePoint": 5,
+      "hex": "0005",
+      "name": "CONTROL-0005",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0006": {
+      "codePoint": 6,
+      "hex": "0006",
+      "name": "CONTROL-0006",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0007": {
+      "codePoint": 7,
+      "hex": "0007",
+      "name": "CONTROL-0007",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "000E": {
+      "codePoint": 14,
+      "hex": "000E",
+      "name": "CONTROL-000E",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "000F": {
+      "codePoint": 15,
+      "hex": "000F",
+      "name": "CONTROL-000F",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0010": {
+      "codePoint": 16,
+      "hex": "0010",
+      "name": "CONTROL-0010",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0011": {
+      "codePoint": 17,
+      "hex": "0011",
+      "name": "CONTROL-0011",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0012": {
+      "codePoint": 18,
+      "hex": "0012",
+      "name": "CONTROL-0012",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0013": {
+      "codePoint": 19,
+      "hex": "0013",
+      "name": "CONTROL-0013",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0014": {
+      "codePoint": 20,
+      "hex": "0014",
+      "name": "CONTROL-0014",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0015": {
+      "codePoint": 21,
+      "hex": "0015",
+      "name": "CONTROL-0015",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0016": {
+      "codePoint": 22,
+      "hex": "0016",
+      "name": "CONTROL-0016",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0017": {
+      "codePoint": 23,
+      "hex": "0017",
+      "name": "CONTROL-0017",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0018": {
+      "codePoint": 24,
+      "hex": "0018",
+      "name": "CONTROL-0018",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0019": {
+      "codePoint": 25,
+      "hex": "0019",
+      "name": "CONTROL-0019",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "001A": {
+      "codePoint": 26,
+      "hex": "001A",
+      "name": "CONTROL-001A",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "001C": {
+      "codePoint": 28,
+      "hex": "001C",
+      "name": "CONTROL-001C",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "001D": {
+      "codePoint": 29,
+      "hex": "001D",
+      "name": "CONTROL-001D",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "001E": {
+      "codePoint": 30,
+      "hex": "001E",
+      "name": "CONTROL-001E",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "001F": {
+      "codePoint": 31,
+      "hex": "001F",
+      "name": "CONTROL-001F",
+      "generalCategory": "Cc",
+      "findingCategory": "c0Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0080": {
+      "codePoint": 128,
+      "hex": "0080",
+      "name": "C1-CONTROL-0080",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0081": {
+      "codePoint": 129,
+      "hex": "0081",
+      "name": "C1-CONTROL-0081",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0082": {
+      "codePoint": 130,
+      "hex": "0082",
+      "name": "C1-CONTROL-0082",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0083": {
+      "codePoint": 131,
+      "hex": "0083",
+      "name": "C1-CONTROL-0083",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0084": {
+      "codePoint": 132,
+      "hex": "0084",
+      "name": "C1-CONTROL-0084",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0086": {
+      "codePoint": 134,
+      "hex": "0086",
+      "name": "C1-CONTROL-0086",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0087": {
+      "codePoint": 135,
+      "hex": "0087",
+      "name": "C1-CONTROL-0087",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0088": {
+      "codePoint": 136,
+      "hex": "0088",
+      "name": "C1-CONTROL-0088",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0089": {
+      "codePoint": 137,
+      "hex": "0089",
+      "name": "C1-CONTROL-0089",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "008A": {
+      "codePoint": 138,
+      "hex": "008A",
+      "name": "C1-CONTROL-008A",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "008B": {
+      "codePoint": 139,
+      "hex": "008B",
+      "name": "C1-CONTROL-008B",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "008C": {
+      "codePoint": 140,
+      "hex": "008C",
+      "name": "C1-CONTROL-008C",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "008D": {
+      "codePoint": 141,
+      "hex": "008D",
+      "name": "C1-CONTROL-008D",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "008E": {
+      "codePoint": 142,
+      "hex": "008E",
+      "name": "C1-CONTROL-008E",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "008F": {
+      "codePoint": 143,
+      "hex": "008F",
+      "name": "C1-CONTROL-008F",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0090": {
+      "codePoint": 144,
+      "hex": "0090",
+      "name": "C1-CONTROL-0090",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0091": {
+      "codePoint": 145,
+      "hex": "0091",
+      "name": "C1-CONTROL-0091",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0092": {
+      "codePoint": 146,
+      "hex": "0092",
+      "name": "C1-CONTROL-0092",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0093": {
+      "codePoint": 147,
+      "hex": "0093",
+      "name": "C1-CONTROL-0093",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0094": {
+      "codePoint": 148,
+      "hex": "0094",
+      "name": "C1-CONTROL-0094",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0095": {
+      "codePoint": 149,
+      "hex": "0095",
+      "name": "C1-CONTROL-0095",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0096": {
+      "codePoint": 150,
+      "hex": "0096",
+      "name": "C1-CONTROL-0096",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0097": {
+      "codePoint": 151,
+      "hex": "0097",
+      "name": "C1-CONTROL-0097",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0098": {
+      "codePoint": 152,
+      "hex": "0098",
+      "name": "C1-CONTROL-0098",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "0099": {
+      "codePoint": 153,
+      "hex": "0099",
+      "name": "C1-CONTROL-0099",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "009A": {
+      "codePoint": 154,
+      "hex": "009A",
+      "name": "C1-CONTROL-009A",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "009B": {
+      "codePoint": 155,
+      "hex": "009B",
+      "name": "C1-CONTROL-009B",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "009C": {
+      "codePoint": 156,
+      "hex": "009C",
+      "name": "C1-CONTROL-009C",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "009D": {
+      "codePoint": 157,
+      "hex": "009D",
+      "name": "C1-CONTROL-009D",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "009E": {
+      "codePoint": 158,
+      "hex": "009E",
+      "name": "C1-CONTROL-009E",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "009F": {
+      "codePoint": 159,
+      "hex": "009F",
+      "name": "C1-CONTROL-009F",
+      "generalCategory": "Cc",
+      "findingCategory": "c1Control",
+      "severity": "high",
+      "defaultDisposition": "remove",
+      "bidiClass": "BN",
+      "defaultIgnorable": false
+    },
+    "FE00": {
+      "codePoint": 65024,
+      "hex": "FE00",
+      "name": "VARIATION SELECTOR-1",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE01": {
+      "codePoint": 65025,
+      "hex": "FE01",
+      "name": "VARIATION SELECTOR-2",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE02": {
+      "codePoint": 65026,
+      "hex": "FE02",
+      "name": "VARIATION SELECTOR-3",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE03": {
+      "codePoint": 65027,
+      "hex": "FE03",
+      "name": "VARIATION SELECTOR-4",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE04": {
+      "codePoint": 65028,
+      "hex": "FE04",
+      "name": "VARIATION SELECTOR-5",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE05": {
+      "codePoint": 65029,
+      "hex": "FE05",
+      "name": "VARIATION SELECTOR-6",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE06": {
+      "codePoint": 65030,
+      "hex": "FE06",
+      "name": "VARIATION SELECTOR-7",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE07": {
+      "codePoint": 65031,
+      "hex": "FE07",
+      "name": "VARIATION SELECTOR-8",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE08": {
+      "codePoint": 65032,
+      "hex": "FE08",
+      "name": "VARIATION SELECTOR-9",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE09": {
+      "codePoint": 65033,
+      "hex": "FE09",
+      "name": "VARIATION SELECTOR-10",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE0A": {
+      "codePoint": 65034,
+      "hex": "FE0A",
+      "name": "VARIATION SELECTOR-11",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE0B": {
+      "codePoint": 65035,
+      "hex": "FE0B",
+      "name": "VARIATION SELECTOR-12",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE0C": {
+      "codePoint": 65036,
+      "hex": "FE0C",
+      "name": "VARIATION SELECTOR-13",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE0D": {
+      "codePoint": 65037,
+      "hex": "FE0D",
+      "name": "VARIATION SELECTOR-14",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE0E": {
+      "codePoint": 65038,
+      "hex": "FE0E",
+      "name": "VARIATION SELECTOR-15",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "FE0F": {
+      "codePoint": 65039,
+      "hex": "FE0F",
+      "name": "VARIATION SELECTOR-16",
+      "generalCategory": "Mn",
+      "findingCategory": "variationSelector",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "bidiClass": "NSM",
+      "defaultIgnorable": true
+    },
+    "E0020": {
+      "codePoint": 917536,
+      "hex": "E0020",
+      "name": "TAG E0020",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0021": {
+      "codePoint": 917537,
+      "hex": "E0021",
+      "name": "TAG E0021",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0022": {
+      "codePoint": 917538,
+      "hex": "E0022",
+      "name": "TAG E0022",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0023": {
+      "codePoint": 917539,
+      "hex": "E0023",
+      "name": "TAG E0023",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0024": {
+      "codePoint": 917540,
+      "hex": "E0024",
+      "name": "TAG E0024",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0025": {
+      "codePoint": 917541,
+      "hex": "E0025",
+      "name": "TAG E0025",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0026": {
+      "codePoint": 917542,
+      "hex": "E0026",
+      "name": "TAG E0026",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0027": {
+      "codePoint": 917543,
+      "hex": "E0027",
+      "name": "TAG E0027",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0028": {
+      "codePoint": 917544,
+      "hex": "E0028",
+      "name": "TAG E0028",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0029": {
+      "codePoint": 917545,
+      "hex": "E0029",
+      "name": "TAG E0029",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E002A": {
+      "codePoint": 917546,
+      "hex": "E002A",
+      "name": "TAG E002A",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E002B": {
+      "codePoint": 917547,
+      "hex": "E002B",
+      "name": "TAG E002B",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E002C": {
+      "codePoint": 917548,
+      "hex": "E002C",
+      "name": "TAG E002C",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E002D": {
+      "codePoint": 917549,
+      "hex": "E002D",
+      "name": "TAG E002D",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E002E": {
+      "codePoint": 917550,
+      "hex": "E002E",
+      "name": "TAG E002E",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E002F": {
+      "codePoint": 917551,
+      "hex": "E002F",
+      "name": "TAG E002F",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0030": {
+      "codePoint": 917552,
+      "hex": "E0030",
+      "name": "TAG E0030",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0031": {
+      "codePoint": 917553,
+      "hex": "E0031",
+      "name": "TAG E0031",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0032": {
+      "codePoint": 917554,
+      "hex": "E0032",
+      "name": "TAG E0032",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0033": {
+      "codePoint": 917555,
+      "hex": "E0033",
+      "name": "TAG E0033",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0034": {
+      "codePoint": 917556,
+      "hex": "E0034",
+      "name": "TAG E0034",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0035": {
+      "codePoint": 917557,
+      "hex": "E0035",
+      "name": "TAG E0035",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0036": {
+      "codePoint": 917558,
+      "hex": "E0036",
+      "name": "TAG E0036",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0037": {
+      "codePoint": 917559,
+      "hex": "E0037",
+      "name": "TAG E0037",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0038": {
+      "codePoint": 917560,
+      "hex": "E0038",
+      "name": "TAG E0038",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0039": {
+      "codePoint": 917561,
+      "hex": "E0039",
+      "name": "TAG E0039",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E003A": {
+      "codePoint": 917562,
+      "hex": "E003A",
+      "name": "TAG E003A",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E003B": {
+      "codePoint": 917563,
+      "hex": "E003B",
+      "name": "TAG E003B",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E003C": {
+      "codePoint": 917564,
+      "hex": "E003C",
+      "name": "TAG E003C",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E003D": {
+      "codePoint": 917565,
+      "hex": "E003D",
+      "name": "TAG E003D",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E003E": {
+      "codePoint": 917566,
+      "hex": "E003E",
+      "name": "TAG E003E",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E003F": {
+      "codePoint": 917567,
+      "hex": "E003F",
+      "name": "TAG E003F",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0040": {
+      "codePoint": 917568,
+      "hex": "E0040",
+      "name": "TAG E0040",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0041": {
+      "codePoint": 917569,
+      "hex": "E0041",
+      "name": "TAG E0041",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0042": {
+      "codePoint": 917570,
+      "hex": "E0042",
+      "name": "TAG E0042",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0043": {
+      "codePoint": 917571,
+      "hex": "E0043",
+      "name": "TAG E0043",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0044": {
+      "codePoint": 917572,
+      "hex": "E0044",
+      "name": "TAG E0044",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0045": {
+      "codePoint": 917573,
+      "hex": "E0045",
+      "name": "TAG E0045",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0046": {
+      "codePoint": 917574,
+      "hex": "E0046",
+      "name": "TAG E0046",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0047": {
+      "codePoint": 917575,
+      "hex": "E0047",
+      "name": "TAG E0047",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0048": {
+      "codePoint": 917576,
+      "hex": "E0048",
+      "name": "TAG E0048",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0049": {
+      "codePoint": 917577,
+      "hex": "E0049",
+      "name": "TAG E0049",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E004A": {
+      "codePoint": 917578,
+      "hex": "E004A",
+      "name": "TAG E004A",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E004B": {
+      "codePoint": 917579,
+      "hex": "E004B",
+      "name": "TAG E004B",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E004C": {
+      "codePoint": 917580,
+      "hex": "E004C",
+      "name": "TAG E004C",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E004D": {
+      "codePoint": 917581,
+      "hex": "E004D",
+      "name": "TAG E004D",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E004E": {
+      "codePoint": 917582,
+      "hex": "E004E",
+      "name": "TAG E004E",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E004F": {
+      "codePoint": 917583,
+      "hex": "E004F",
+      "name": "TAG E004F",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0050": {
+      "codePoint": 917584,
+      "hex": "E0050",
+      "name": "TAG E0050",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0051": {
+      "codePoint": 917585,
+      "hex": "E0051",
+      "name": "TAG E0051",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0052": {
+      "codePoint": 917586,
+      "hex": "E0052",
+      "name": "TAG E0052",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0053": {
+      "codePoint": 917587,
+      "hex": "E0053",
+      "name": "TAG E0053",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0054": {
+      "codePoint": 917588,
+      "hex": "E0054",
+      "name": "TAG E0054",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0055": {
+      "codePoint": 917589,
+      "hex": "E0055",
+      "name": "TAG E0055",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0056": {
+      "codePoint": 917590,
+      "hex": "E0056",
+      "name": "TAG E0056",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0057": {
+      "codePoint": 917591,
+      "hex": "E0057",
+      "name": "TAG E0057",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0058": {
+      "codePoint": 917592,
+      "hex": "E0058",
+      "name": "TAG E0058",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0059": {
+      "codePoint": 917593,
+      "hex": "E0059",
+      "name": "TAG E0059",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E005A": {
+      "codePoint": 917594,
+      "hex": "E005A",
+      "name": "TAG E005A",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E005B": {
+      "codePoint": 917595,
+      "hex": "E005B",
+      "name": "TAG E005B",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E005C": {
+      "codePoint": 917596,
+      "hex": "E005C",
+      "name": "TAG E005C",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E005D": {
+      "codePoint": 917597,
+      "hex": "E005D",
+      "name": "TAG E005D",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E005E": {
+      "codePoint": 917598,
+      "hex": "E005E",
+      "name": "TAG E005E",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E005F": {
+      "codePoint": 917599,
+      "hex": "E005F",
+      "name": "TAG E005F",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0060": {
+      "codePoint": 917600,
+      "hex": "E0060",
+      "name": "TAG E0060",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0061": {
+      "codePoint": 917601,
+      "hex": "E0061",
+      "name": "TAG E0061",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0062": {
+      "codePoint": 917602,
+      "hex": "E0062",
+      "name": "TAG E0062",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0063": {
+      "codePoint": 917603,
+      "hex": "E0063",
+      "name": "TAG E0063",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0064": {
+      "codePoint": 917604,
+      "hex": "E0064",
+      "name": "TAG E0064",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0065": {
+      "codePoint": 917605,
+      "hex": "E0065",
+      "name": "TAG E0065",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0066": {
+      "codePoint": 917606,
+      "hex": "E0066",
+      "name": "TAG E0066",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0067": {
+      "codePoint": 917607,
+      "hex": "E0067",
+      "name": "TAG E0067",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0068": {
+      "codePoint": 917608,
+      "hex": "E0068",
+      "name": "TAG E0068",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0069": {
+      "codePoint": 917609,
+      "hex": "E0069",
+      "name": "TAG E0069",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E006A": {
+      "codePoint": 917610,
+      "hex": "E006A",
+      "name": "TAG E006A",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E006B": {
+      "codePoint": 917611,
+      "hex": "E006B",
+      "name": "TAG E006B",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E006C": {
+      "codePoint": 917612,
+      "hex": "E006C",
+      "name": "TAG E006C",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E006D": {
+      "codePoint": 917613,
+      "hex": "E006D",
+      "name": "TAG E006D",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E006E": {
+      "codePoint": 917614,
+      "hex": "E006E",
+      "name": "TAG E006E",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E006F": {
+      "codePoint": 917615,
+      "hex": "E006F",
+      "name": "TAG E006F",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0070": {
+      "codePoint": 917616,
+      "hex": "E0070",
+      "name": "TAG E0070",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0071": {
+      "codePoint": 917617,
+      "hex": "E0071",
+      "name": "TAG E0071",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0072": {
+      "codePoint": 917618,
+      "hex": "E0072",
+      "name": "TAG E0072",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0073": {
+      "codePoint": 917619,
+      "hex": "E0073",
+      "name": "TAG E0073",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0074": {
+      "codePoint": 917620,
+      "hex": "E0074",
+      "name": "TAG E0074",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0075": {
+      "codePoint": 917621,
+      "hex": "E0075",
+      "name": "TAG E0075",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0076": {
+      "codePoint": 917622,
+      "hex": "E0076",
+      "name": "TAG E0076",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0077": {
+      "codePoint": 917623,
+      "hex": "E0077",
+      "name": "TAG E0077",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0078": {
+      "codePoint": 917624,
+      "hex": "E0078",
+      "name": "TAG E0078",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E0079": {
+      "codePoint": 917625,
+      "hex": "E0079",
+      "name": "TAG E0079",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E007A": {
+      "codePoint": 917626,
+      "hex": "E007A",
+      "name": "TAG E007A",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E007B": {
+      "codePoint": 917627,
+      "hex": "E007B",
+      "name": "TAG E007B",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E007C": {
+      "codePoint": 917628,
+      "hex": "E007C",
+      "name": "TAG E007C",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E007D": {
+      "codePoint": 917629,
+      "hex": "E007D",
+      "name": "TAG E007D",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    },
+    "E007E": {
+      "codePoint": 917630,
+      "hex": "E007E",
+      "name": "TAG E007E",
+      "generalCategory": "Cf",
+      "findingCategory": "tag",
+      "severity": "medium",
+      "defaultDisposition": "review",
+      "bidiClass": "BN",
+      "defaultIgnorable": true
+    }
+  },
+  "ranges": [
+    {
+      "start": 173,
+      "end": 173,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 847,
+      "end": 847,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 1564,
+      "end": 1564,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 4447,
+      "end": 4448,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 6068,
+      "end": 6069,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 6155,
+      "end": 6159,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 8203,
+      "end": 8207,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 8234,
+      "end": 8238,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 8288,
+      "end": 8303,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 12644,
+      "end": 12644,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 65024,
+      "end": 65039,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 65279,
+      "end": 65279,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 65440,
+      "end": 65440,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 65520,
+      "end": 65528,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 113824,
+      "end": 113827,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 119155,
+      "end": 119162,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    },
+    {
+      "start": 917504,
+      "end": 921599,
+      "findingCategory": "defaultIgnorable",
+      "severity": "low",
+      "defaultDisposition": "review",
+      "defaultIgnorable": true
+    }
+  ],
+  "extendedPictographicRanges": [
+    {
+      "start": 8986,
+      "end": 8987
+    },
+    {
+      "start": 9193,
+      "end": 9196
+    },
+    {
+      "start": 9200,
+      "end": 9200
+    },
+    {
+      "start": 9203,
+      "end": 9203
+    },
+    {
+      "start": 9725,
+      "end": 9726
+    },
+    {
+      "start": 9748,
+      "end": 9749
+    },
+    {
+      "start": 9800,
+      "end": 9811
+    },
+    {
+      "start": 9855,
+      "end": 9855
+    },
+    {
+      "start": 9875,
+      "end": 9875
+    },
+    {
+      "start": 9889,
+      "end": 9889
+    },
+    {
+      "start": 9898,
+      "end": 9899
+    },
+    {
+      "start": 9917,
+      "end": 9918
+    },
+    {
+      "start": 9924,
+      "end": 9925
+    },
+    {
+      "start": 9934,
+      "end": 9934
+    },
+    {
+      "start": 9940,
+      "end": 9940
+    },
+    {
+      "start": 9962,
+      "end": 9962
+    },
+    {
+      "start": 9970,
+      "end": 9971
+    },
+    {
+      "start": 9973,
+      "end": 9973
+    },
+    {
+      "start": 9978,
+      "end": 9978
+    },
+    {
+      "start": 9981,
+      "end": 9981
+    },
+    {
+      "start": 9989,
+      "end": 9989
+    },
+    {
+      "start": 9994,
+      "end": 9995
+    },
+    {
+      "start": 10024,
+      "end": 10024
+    },
+    {
+      "start": 10060,
+      "end": 10060
+    },
+    {
+      "start": 10062,
+      "end": 10062
+    },
+    {
+      "start": 10067,
+      "end": 10069
+    },
+    {
+      "start": 10071,
+      "end": 10071
+    },
+    {
+      "start": 10133,
+      "end": 10135
+    },
+    {
+      "start": 10160,
+      "end": 10160
+    },
+    {
+      "start": 10175,
+      "end": 10175
+    },
+    {
+      "start": 11035,
+      "end": 11036
+    },
+    {
+      "start": 126980,
+      "end": 126980
+    },
+    {
+      "start": 127183,
+      "end": 127183
+    },
+    {
+      "start": 127374,
+      "end": 127374
+    },
+    {
+      "start": 127377,
+      "end": 127386
+    },
+    {
+      "start": 127462,
+      "end": 127487
+    },
+    {
+      "start": 127489,
+      "end": 127489
+    },
+    {
+      "start": 127514,
+      "end": 127514
+    },
+    {
+      "start": 127535,
+      "end": 127535
+    },
+    {
+      "start": 127538,
+      "end": 127542
+    },
+    {
+      "start": 127544,
+      "end": 127546
+    },
+    {
+      "start": 127568,
+      "end": 127569
+    },
+    {
+      "start": 127744,
+      "end": 127776
+    },
+    {
+      "start": 127789,
+      "end": 127797
+    },
+    {
+      "start": 127799,
+      "end": 127868
+    },
+    {
+      "start": 127870,
+      "end": 127891
+    },
+    {
+      "start": 127904,
+      "end": 127946
+    },
+    {
+      "start": 127951,
+      "end": 127955
+    },
+    {
+      "start": 127968,
+      "end": 127984
+    },
+    {
+      "start": 127988,
+      "end": 127988
+    },
+    {
+      "start": 127992,
+      "end": 128062
+    },
+    {
+      "start": 128064,
+      "end": 128064
+    },
+    {
+      "start": 128066,
+      "end": 128252
+    },
+    {
+      "start": 128255,
+      "end": 128317
+    },
+    {
+      "start": 128331,
+      "end": 128334
+    },
+    {
+      "start": 128336,
+      "end": 128359
+    },
+    {
+      "start": 128378,
+      "end": 128378
+    },
+    {
+      "start": 128405,
+      "end": 128406
+    },
+    {
+      "start": 128420,
+      "end": 128420
+    },
+    {
+      "start": 128507,
+      "end": 128591
+    },
+    {
+      "start": 128640,
+      "end": 128709
+    },
+    {
+      "start": 128716,
+      "end": 128716
+    },
+    {
+      "start": 128720,
+      "end": 128722
+    },
+    {
+      "start": 128725,
+      "end": 128727
+    },
+    {
+      "start": 128732,
+      "end": 128735
+    },
+    {
+      "start": 128747,
+      "end": 128748
+    },
+    {
+      "start": 128756,
+      "end": 128764
+    },
+    {
+      "start": 128992,
+      "end": 129003
+    },
+    {
+      "start": 129008,
+      "end": 129008
+    },
+    {
+      "start": 129292,
+      "end": 129338
+    },
+    {
+      "start": 129340,
+      "end": 129349
+    },
+    {
+      "start": 129351,
+      "end": 129535
+    },
+    {
+      "start": 129648,
+      "end": 129660
+    },
+    {
+      "start": 129664,
+      "end": 129673
+    },
+    {
+      "start": 129679,
+      "end": 129734
+    },
+    {
+      "start": 129742,
+      "end": 129756
+    },
+    {
+      "start": 129759,
+      "end": 129769
+    },
+    {
+      "start": 129776,
+      "end": 129784
+    }
+  ],
+  "variationSelectorSupplement": {
+    "start": 917760,
+    "end": 917999
+  },
+  "tagRange": {
+    "start": 917504,
+    "end": 917631
+  },
+  "privateUseRanges": [
+    {
+      "start": 57344,
+      "end": 63743
+    },
+    {
+      "start": 983040,
+      "end": 1048573
+    },
+    {
+      "start": 1048576,
+      "end": 1114109
+    }
+  ],
+  "noncharacterRanges": [
+    {
+      "start": 64976,
+      "end": 65007
+    },
+    {
+      "start": 65534,
+      "end": 65535
+    },
+    {
+      "start": 131070,
+      "end": 131071
+    },
+    {
+      "start": 1114110,
+      "end": 1114111
+    }
+  ],
+  "joiningScriptCodes": [
+    "Arab",
+    "Syrc",
+    "Mong",
+    "Nkoo",
+    "Mand",
+    "Adlm"
+  ],
+  "zwspScriptCodes": [
+    "Thai",
+    "Laoo",
+    "Khmr",
+    "Mymr"
+  ],
+  "scriptRanges": {
+    "Arab": [
+      [
+        1536,
+        1791
+      ],
+      [
+        1872,
+        1919
+      ],
+      [
+        2208,
+        2303
+      ],
+      [
+        64336,
+        65023
+      ],
+      [
+        65136,
+        65279
+      ]
+    ],
+    "Hebr": [
+      [
+        1424,
+        1535
+      ]
+    ],
+    "Deva": [
+      [
+        2304,
+        2431
+      ]
+    ],
+    "Thai": [
+      [
+        3584,
+        3711
+      ]
+    ],
+    "Laoo": [
+      [
+        3712,
+        3839
+      ]
+    ],
+    "Khmr": [
+      [
+        6016,
+        6143
+      ]
+    ],
+    "Mymr": [
+      [
+        4096,
+        4255
+      ]
+    ],
+    "Grek": [
+      [
+        880,
+        1023
+      ]
+    ],
+    "Cyrl": [
+      [
+        1024,
+        1279
+      ]
+    ],
+    "Hani": [
+      [
+        19968,
+        40959
+      ]
+    ],
+    "Hang": [
+      [
+        44032,
+        55215
+      ]
+    ],
+    "Hira": [
+      [
+        12352,
+        12447
+      ]
+    ],
+    "Kana": [
+      [
+        12448,
+        12543
+      ]
+    ]
+  },
+  "confusablePairs": [
+    {
+      "latin": "a",
+      "lookalike": "а",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER A"
+    },
+    {
+      "latin": "e",
+      "lookalike": "е",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER IE"
+    },
+    {
+      "latin": "o",
+      "lookalike": "о",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER O"
+    },
+    {
+      "latin": "p",
+      "lookalike": "р",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER ER"
+    },
+    {
+      "latin": "c",
+      "lookalike": "с",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER ES"
+    },
+    {
+      "latin": "x",
+      "lookalike": "х",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER HA"
+    },
+    {
+      "latin": "y",
+      "lookalike": "у",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER U"
+    },
+    {
+      "latin": "i",
+      "lookalike": "і",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I"
+    },
+    {
+      "latin": "j",
+      "lookalike": "ј",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER JE"
+    },
+    {
+      "latin": "s",
+      "lookalike": "ѕ",
+      "script": "Cyrl",
+      "name": "CYRILLIC SMALL LETTER DZE"
+    },
+    {
+      "latin": "o",
+      "lookalike": "ο",
+      "script": "Grek",
+      "name": "GREEK SMALL LETTER OMICRON"
+    },
+    {
+      "latin": "A",
+      "lookalike": "Α",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER ALPHA"
+    },
+    {
+      "latin": "B",
+      "lookalike": "Β",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER BETA"
+    },
+    {
+      "latin": "E",
+      "lookalike": "Ε",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER EPSILON"
+    },
+    {
+      "latin": "H",
+      "lookalike": "Η",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER ETA"
+    },
+    {
+      "latin": "I",
+      "lookalike": "Ι",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER IOTA"
+    },
+    {
+      "latin": "K",
+      "lookalike": "Κ",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER KAPPA"
+    },
+    {
+      "latin": "M",
+      "lookalike": "Μ",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER MU"
+    },
+    {
+      "latin": "N",
+      "lookalike": "Ν",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER NU"
+    },
+    {
+      "latin": "O",
+      "lookalike": "Ο",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER OMICRON"
+    },
+    {
+      "latin": "P",
+      "lookalike": "Ρ",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER RHO"
+    },
+    {
+      "latin": "T",
+      "lookalike": "Τ",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER TAU"
+    },
+    {
+      "latin": "X",
+      "lookalike": "Χ",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER CHI"
+    },
+    {
+      "latin": "Y",
+      "lookalike": "Υ",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER UPSILON"
+    },
+    {
+      "latin": "Z",
+      "lookalike": "Ζ",
+      "script": "Grek",
+      "name": "GREEK CAPITAL LETTER ZETA"
+    }
+  ],
+  "sentinels": {
+    "zwsp": 8203,
+    "zwj": 8205,
+    "zwnj": 8204,
+    "bom": 65279,
+    "lri": 8294,
+    "pdi": 8297,
+    "nbsp": 160,
+    "vs16": 65039
+  }
+}

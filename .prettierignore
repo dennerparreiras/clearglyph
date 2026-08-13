@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+storybook-static
+pnpm-lock.yaml
+uv.lock
+apps/web/src/assets/brand/generated
+apps/web/src/assets/brand/source
+*.png
+*.webp
+*.avif
+*.woff2
+*.ttf
+shared/unicode/*.json
+shared/contracts/openapi.json
+clearglyph-mega-prompt.md

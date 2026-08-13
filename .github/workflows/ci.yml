@@ -1,0 +1,54 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Setup pnpm
+        uses: pnpm/action-setup@7088e561eb65bb68695d245aa206f005ef30921d # v4.1.0
+        with:
+          version: 11.20.0
+      - name: Setup Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: Setup uv
+        uses: astral-sh/setup-uv@f0ec1fc3b38f5e7cd731bb6ce540c5af426746bb # v6.1.0
+        with:
+          python-version: '3.12'
+      - name: Install JavaScript
+        run: pnpm install --frozen-lockfile
+      - name: Install Python
+        run: uv sync --frozen --all-groups
+      - name: Verify docs and contracts
+        run: |
+          pnpm docs:verify
+          pnpm i18n:verify
+          pnpm unicode:verify
+          pnpm generated:check
+      - name: Lint and types
+        run: |
+          pnpm format:check
+          pnpm lint
+          pnpm stylelint
+          pnpm typecheck
+      - name: Tests
+        run: pnpm test:unit
+      - name: Build
+        run: pnpm build
