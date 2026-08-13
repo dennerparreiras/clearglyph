@@ -11,11 +11,16 @@ import './CgPrivacyNotice.scss';
 export function CgPrivacyNotice(): ReactNode {
   const { t } = useTranslation();
   return (
-    <section className="cg-privacy-notice" aria-labelledby="privacy-title">
-      <h2 id="privacy-title">{t('privacy.title')}</h2>
-      <p>{t('privacy.summary')}</p>
-      <p>{t('privacy.local')}</p>
-      <p>{t('privacy.server')}</p>
-    </section>
+    <details className="cg-privacy-notice">
+      <summary>
+        <span>{t('privacy.title')}</span>
+        <span className="cg-privacy-notice__hint">{t('privacy.learnMore')}</span>
+      </summary>
+      <div className="cg-privacy-notice__body">
+        <p>{t('privacy.summary')}</p>
+        <p>{t('privacy.local')}</p>
+        <p>{t('privacy.server')}</p>
+      </div>
+    </details>
   );
 }

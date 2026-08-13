@@ -14,6 +14,7 @@ Reusable `Cg*` packages. Each package has TSX, SCSS/BEM, tests or stories, TSDoc
 - [CgFindingsSummary](cg-findings-summary.md)
 - [CgFooter](cg-footer.md)
 - [CgHeader](cg-header.md)
+- [CgHero](cg-hero.md)
 - [CgIconButton](cg-icon-button.md)
 - [CgInspectorToolbar](cg-inspector-toolbar.md)
 - [CgLanguageSelector](cg-language-selector.md)

@@ -14,22 +14,24 @@ The design system communicates forensic precision without fear. It is calm, acce
 
 ## Visual direction
 
-- Midnight navy anchors trust and primary actions.
-- Paper/off-white surfaces maximize inspection clarity.
-- Mint identifies safe/clean outcomes; it is not body text on white.
-- Amber marks review/context-dependent findings.
-- Coral/red is reserved for actual destructive/error semantics.
-- Rounded surfaces and restrained elevation feel approachable while crisp borders preserve precision.
+- Deep plum and violet anchor identity, navigation, selection, focus, and the primary clean action.
+- Cool paper/lavender canvases and white or near-black-purple surfaces maximize inspection clarity.
+- Green is reserved for verified clear/success states; amber marks review or context dependence; red is reserved for destructive/error semantics. Purple never replaces those meanings.
+- Manrope provides a refined interface voice; JetBrains Mono differentiates literal source text, metrics, and Unicode identifiers.
+- Rounded surfaces use the `6/10/14/20/28 px` scale. Nested surfaces step down one radius; pill radii are reserved for chips, compact status, and trust signals.
+- Elevation is restrained and purple-tinted in light mode. Borders remain visible because shadow alone is not a sufficient boundary.
+- Gradients are limited to page ambience, stable chrome/hero, and the primary action. Secondary actions and data surfaces remain quiet.
+- Generated art supplies atmosphere, never instructions, status, evidence, or text. It disappears without information loss.
 
 ## Layout
 
-Mobile order: capability/privacy notice, labeled editor and metrics, editor, primary action/toolbar, findings summary/list/details, export/copy, supporting disclosure/footer. Wide layouts may use a two-column workspace without changing DOM, reading, or tab order.
+Mobile order: brand promise, labeled editor and metrics, editor, primary clean/copy actions, history, advanced actions, findings summary/list/details, export, privacy/safety, footer. Wide layouts may use a two-column workspace without changing DOM, reading, or tab order.
 
 Use fluid logical gutters, readable copy width, and a wider tokenized editor workspace. Primary controls are at least 44 × 44 CSS px. Content reflows at 320 CSS px and remains usable at 400% zoom.
 
 ## Required components
 
-`CgAppShell`, `CgHeader`, `CgFooter`, `CgLanguageSelector`, `CgThemeToggle`, `CgButton`, `CgIconButton`, `CgTextInspector`, `CgInspectorToolbar`, `CgFindingMarker`, `CgFindingsSummary`, `CgFindingList`, `CgFindingDetails`, `CgRiskBadge`, `CgCleaningModeSelector`, `CgDiffPreviewDialog`, `CgExportMenu`, `CgToast`, `CgDisclosure`, `CgPrivacyNotice`, `CgOfflineBanner`, `CgUpdatePrompt`, and `CgVisuallyHidden`.
+`CgAppShell`, `CgHeader`, `CgHero`, `CgFooter`, `CgLanguageSelector`, `CgThemeToggle`, `CgButton`, `CgIconButton`, `CgTextInspector`, `CgInspectorToolbar`, `CgFindingMarker`, `CgFindingsSummary`, `CgFindingList`, `CgFindingDetails`, `CgRiskBadge`, `CgCleaningModeSelector`, `CgDiffPreviewDialog`, `CgExportMenu`, `CgToast`, `CgDisclosure`, `CgPrivacyNotice`, `CgOfflineBanner`, `CgUpdatePrompt`, and `CgVisuallyHidden`.
 
 ## Component acceptance
 

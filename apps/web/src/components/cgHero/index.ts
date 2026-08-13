@@ -1,0 +1,1 @@
+export { CgHero } from './CgHero';

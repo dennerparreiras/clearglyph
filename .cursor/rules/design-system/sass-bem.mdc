@@ -1,6 +1,6 @@
 ---
 description: ClearGlyph design-system, Sass/BEM, tokens, Storybook, and component rules.
-globs: "apps/web/**/*.{scss,tsx,stories.tsx}"
+globs: 'apps/web/**/*.{scss,tsx,stories.tsx}'
 alwaysApply: false
 ---
 
@@ -11,6 +11,10 @@ Canonical sources: `docs/design-system/DesignSystem.md`, `docs/design-system/tok
 - Build the reusable `Cg*` primitive before feature composition.
 - Every reusable component needs public typed API, SCSS, tests, stories, TSDoc, and component documentation.
 - Use semantic token variables only. No raw one-off color/spacing/radius/shadow/z-index/duration/type values.
+- The ClearGlyph brand foundation is deep plum/violet. Use purple only for identity, navigation, focus, selection, and primary action; keep success green, review/warning amber, and destructive/error red.
+- Stable dark-purple chrome uses the invariant `chrome` token family, never theme-remapped foreground tokens. Gradients are limited to page ambience, chrome/hero, and the primary action.
+- Generated art is decorative: no generated lettering, no semantic-only imagery, no inaccessible status, and no probabilistic AI-authorship claim. Provide intrinsic size, modern derivatives, loading policy, and an empty alternative where decorative.
+- Use the documented `6/10/14/20/28 px` radius scale, nested-radius step-down, four elevation roles, and Manrope/JetBrains Mono type roles consistently.
 - BEM is `.cg-block__element--modifier`; use `@use`/`@forward`, logical properties, nesting ≤ 3.
 - No CSS-in-JS, inline style objects, utility soup, deprecated Sass `@import`, cross-package selectors, or unexplained `!important`.
 - Stories cover variants, empty/loading/busy/disabled/error, narrow/desktop, long locales/pseudo-locale, light/dark, reduced motion, forced colors, and keyboard focus.

@@ -14,14 +14,17 @@ body,
 
 html {
   font-size: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
   font-family: var(--cg-font-sans);
   color: var(--cg-color-ink);
-  background-color: var(--cg-color-page);
-  line-height: 1.5;
+  background: var(--cg-gradient-page);
+  line-height: var(--cg-leading-body);
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
 }
 
 :focus-visible {
@@ -36,6 +39,7 @@ body {
 }
 
 img {
+  display: block;
   max-inline-size: 100%;
   block-size: auto;
 }
@@ -45,4 +49,16 @@ input,
 select,
 textarea {
   font: inherit;
+  accent-color: var(--cg-color-brand);
+}
+
+::selection {
+  background: var(--cg-color-lilac);
+  color: var(--cg-color-ink-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

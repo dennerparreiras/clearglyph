@@ -55,7 +55,7 @@ Allowed statuses: `TODO`, `READY`, `IN_PROGRESS`, `BLOCKED`, `DONE`, and `WONT_D
 - Owner: Implementation agent
 - Dependencies: CG-002
 - Acceptance criteria: Complete Phase 2; preserve master image hashes; generate optimized derivatives and PWA assets deterministically; component stories/tests/docs pass.
-- Evidence: 23 `Cg*` packages with SCSS/BEM, stories, tests, TSDoc, `index.ts`, and component docs. `pnpm test:storybook` and `pnpm storybook:build` passed. PWA icons are copied from the master PNG; deterministic sharp resize is CG-026.
+- Evidence: 24 `Cg*` packages with SCSS/BEM, stories, tests, TSDoc, `index.ts`, and component docs. The active v2 purple masters produce verified AVIF/WebP/social/PWA derivatives through Sharp and a checksummed manifest. `pnpm test:storybook`, `pnpm storybook:build`, and `pnpm generated:check` pass.
 - Notes: Design system precedes product screen composition.
 
 ### CG-004 — Build the versioned Unicode inspection and cleaning engine
@@ -79,7 +79,7 @@ Allowed statuses: `TODO`, `READY`, `IN_PROGRESS`, `BLOCKED`, `DONE`, and `WONT_D
 - Owner: Implementation agent
 - Dependencies: CG-003, CG-004
 - Acceptance criteria: Exact visible markers, semantic finding list, worker integration, safe/strict cleaning, undo/redo, clipboard, accessibility fallback, and browser tests pass.
-- Evidence: Inspector workspace with semantic list/details, safe/strict clean, undo/redo, clipboard, local exports, Playwright inspector E2E, and Vitest browser inspect test passed. The default editor is the accessible textarea. CodeMirror decorations and off-thread worker UI wiring are CG-025. Worker request handling is unit-tested via `handleInspectRequest`.
+- Evidence: Inspector workspace with semantic list/details, exact UTF-16 visible character map, safe/strict clean, undo/redo/restore, clipboard, local exports, native destructive confirmations, Playwright inspector E2E, and Vitest browser inspect test passed. The default editor remains the accessible textarea. CodeMirror editing decorations and off-thread worker UI wiring are CG-025. Worker request handling is unit-tested via `handleInspectRequest`.
 - Notes: Manual AT matrix remains CG-023.
 
 ### CG-006 — Implement secure export formats
@@ -322,16 +322,41 @@ Allowed statuses: `TODO`, `READY`, `IN_PROGRESS`, `BLOCKED`, `DONE`, and `WONT_D
 - Dependencies: CG-005, CG-023
 - Acceptance criteria: CodeMirror 6 decorations match the semantic findings list, keyboard/AT parity is proven, and inspection above the measured threshold runs in a worker with revision cancellation and main-thread fallback.
 - Evidence: Not started. The MVP ships the accessible textarea editor; `handleInspectRequest` is tested independently.
-- Notes: Do not replace the semantic findings list with decorations.
+- Notes: A synchronized, read-only visible character map now exposes exact suspicious ranges without replacing the textarea or semantic findings list. Full CodeMirror editing decorations and worker threshold wiring remain pending. Do not replace the semantic findings list with decorations.
 
 ### CG-026 — Deterministic sharp PWA icon and brand derivative generation
 
 - Category: Design system
 - Priority: P1
-- Status: TODO
+- Status: DONE
 - Discovered: 2026-08-12
 - Owner: Implementation agent
 - Dependencies: CG-003, CG-021
 - Acceptance criteria: `scripts/generate-brand-assets.mjs` resizes the master PNG to 192/512/maskable sizes and AVIF/WebP/OG derivatives with checksums; masters remain unmodified.
-- Evidence: Not started. Current script copies the master PNG as a deterministic placeholder.
-- Notes: Preserve the SHA-256 hashes recorded in `docs/design-system/brand-assets.md`.
+- Evidence: `scripts/generate-brand-assets.mjs` uses Sharp 0.35.3 to create 64/192/512/maskable PNG icons, 960 px AVIF/WebP hero, 480 px AVIF/WebP empty art, and a 1200 × 630 social card. `generated-manifest.json` records dimensions, bytes, and SHA-256; `scripts/verify-generated.mjs` rejects source or output drift; `pnpm generated:check` passes.
+- Notes: Active v2 source hashes are pinned in both the canonical asset document and verification script. Original masters remain preserved.
+
+### CG-027 — Purple visual-system and product-experience overhaul
+
+- Category: Design system / Product quality
+- Priority: P0
+- Status: DONE
+- Discovered: 2026-08-12
+- Owner: Codex design and implementation review
+- Dependencies: CG-003, CG-005, completed MVP implementation
+- Acceptance criteria:
+  - The rendered product is audited at mobile and desktop sizes before and after the change.
+  - A refined, accessible purple-based semantic palette, typography hierarchy, spacing, radius, elevation, decorative-art, and motion contract is documented in the canonical design-system docs and Cursor rule.
+  - Generated raster artwork adds depth and brand character without containing text, replacing semantic content, weakening privacy, or harming LCP/accessibility.
+  - The application shell, header, hero/introduction, editor workspace, findings, commands, export surface, disclosures, footer, empty states, light/dark themes, and responsive states use the updated system consistently.
+  - Product UX, accessibility, or quality defects discovered during the audit are fixed or recorded as stable backlog items with evidence.
+  - Modified components keep SCSS/BEM ownership, i18n, TSDoc, Storybook, and behavioral tests current.
+  - All applicable frontend, documentation, generated-asset, build, Storybook, browser, and E2E gates pass; Python gates remain green if affected.
+- Evidence:
+  - Canonical purple palette/type/radius/elevation/art rules are synchronized across `docs/design-system/**`, ADR 0004, runtime Sass tokens, and `.cursor/rules/design-system/sass-bem.mdc`.
+  - Three versioned v2 image-generation masters and nine optimized derivatives are documented and hash/dimension verified.
+  - `CgHero`, the two-column workbench, responsive mobile composition, marked character map, finding/export/privacy surfaces, native dialogs, stable light/dark chrome, and default-English locale behavior are implemented.
+  - Restore-original baseline, reversible export consent, empty-toast rendering, duplicate heading IDs, offline export feedback, destructive clear confirmation, and OpenAPI generated drift were corrected with tests.
+  - Final Playwright visual audit passed at 1440 × 1000 and 390 × 844 in light/dark plus populated findings state. Production JS is 114.06 KiB gzip against the 250 KiB budget; the eager hero WebP is 22,140 bytes.
+  - Complete validation evidence is recorded in `PROGRESS_LOG.md` at 2026-08-13 00:00 BRT.
+- Notes: Purple is the brand foundation; semantic success/warning/danger colors remain distinct and contrast-safe. CG-008 and CG-021 through CG-025 retain their independent release/manual-review scope.

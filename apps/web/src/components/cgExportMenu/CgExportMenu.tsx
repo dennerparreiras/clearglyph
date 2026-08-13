@@ -9,6 +9,7 @@ export type ExportItem = Readonly<{
   onSelect: () => void;
   disabled?: boolean;
   description?: string;
+  meta?: string;
 }>;
 
 export type CgExportMenuProps = Readonly<{
@@ -28,7 +29,8 @@ export function CgExportMenu({ title, items }: CgExportMenuProps): ReactNode {
       <h2 id="export-title">{title}</h2>
       <ul>
         {items.map((item) => (
-          <li key={item.id}>
+          <li key={item.id} className="cg-export-menu__item">
+            {item.meta ? <span className="cg-export-menu__meta">{item.meta}</span> : null}
             <CgButton disabled={item.disabled} onClick={item.onSelect}>
               {item.label}
             </CgButton>

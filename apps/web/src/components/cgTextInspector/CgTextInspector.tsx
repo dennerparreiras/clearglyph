@@ -10,6 +10,16 @@ export type CgTextInspectorProps = Readonly<{
   selectedId: string | null;
   fallback: boolean;
   describedBy: string;
+  markers?: readonly InspectorMarker[];
+  onSelectMarker?: (id: string) => void;
+}>;
+
+export type InspectorMarker = Readonly<{
+  id: string;
+  utf16Start: number;
+  utf16End: number;
+  label: string;
+  title: string;
 }>;
 
 /**
@@ -26,6 +36,8 @@ export function CgTextInspector({
   selectedId,
   fallback,
   describedBy,
+  markers = [],
+  onSelectMarker,
 }: CgTextInspectorProps): ReactNode {
   const { t } = useTranslation();
   const handleChange = (event: ChangeEvent<HTMLTextAreaElement>): void => {
@@ -47,6 +59,71 @@ export function CgTextInspector({
         data-selected-finding={selectedId ?? undefined}
         data-finding-count={findingCount}
       />
+      {!fallback ? (
+        <section className="cg-text-inspector__map" aria-label={t('inspector.visualMap')}>
+          <div className="cg-text-inspector__map-header">
+            <span>{t('inspector.visualMap')}</span>
+            <span>{t('inspector.visualMapCount', { count: markers.length })}</span>
+          </div>
+          {markers.length > 0 ? (
+            <pre className="cg-text-inspector__marked-text">
+              {renderMarkedText(value, markers, selectedId, onSelectMarker)}
+            </pre>
+          ) : (
+            <p className="cg-text-inspector__map-empty">{t('inspector.empty')}</p>
+          )}
+        </section>
+      ) : null}
     </div>
   );
+}
+
+/**
+ * Renders source text and exact-position marker buttons from exclusive UTF-16 ranges.
+ *
+ * @param value - Current editor text.
+ * @param markers - Non-overlapping markers produced from the same text revision.
+ * @param selectedId - Currently selected marker, if any.
+ * @param onSelect - Optional selection callback.
+ * @returns Text and marker nodes in source order.
+ * @remarks Runs in O(k log k + n) time and O(k) node space for `k` markers.
+ */
+function renderMarkedText(
+  value: string,
+  markers: readonly InspectorMarker[],
+  selectedId: string | null,
+  onSelect: ((id: string) => void) | undefined,
+): readonly ReactNode[] {
+  const sorted = [...markers].sort((left, right) => left.utf16Start - right.utf16Start);
+  const nodes: ReactNode[] = [];
+  let cursor = 0;
+  for (const marker of sorted) {
+    if (marker.utf16Start < cursor || marker.utf16End > value.length) {
+      continue;
+    }
+    if (marker.utf16Start > cursor) {
+      nodes.push(value.slice(cursor, marker.utf16Start));
+    }
+    nodes.push(
+      <button
+        key={marker.id}
+        type="button"
+        className={
+          marker.id === selectedId
+            ? 'cg-text-inspector__marker cg-text-inspector__marker--selected'
+            : 'cg-text-inspector__marker'
+        }
+        title={marker.title}
+        aria-pressed={marker.id === selectedId}
+        onClick={() => onSelect?.(marker.id)}
+      >
+        {marker.label}
+      </button>,
+    );
+    cursor = marker.utf16End;
+  }
+  if (cursor < value.length) {
+    nodes.push(value.slice(cursor));
+  }
+  return nodes;
 }

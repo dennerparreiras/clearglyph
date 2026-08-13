@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, useId, useRef, type ReactNode } from 'react';
 
 import { CgButton } from '../cgButton';
 import './CgDiffPreviewDialog.scss';
@@ -35,12 +35,35 @@ export function CgDiffPreviewDialog({
   onConfirm,
   onCancel,
 }: CgDiffPreviewDialogProps): ReactNode {
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const titleId = useId();
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!open || dialog === null || dialog.open) {
+      return;
+    }
+    if (typeof dialog.showModal === 'function') {
+      dialog.showModal();
+      return;
+    }
+    dialog.setAttribute('open', '');
+  }, [open]);
+
   if (!open) {
     return null;
   }
   return (
-    <dialog className="cg-diff-preview-dialog" open aria-labelledby="diff-title">
-      <h2 id="diff-title">{title}</h2>
+    <dialog
+      ref={dialogRef}
+      className="cg-diff-preview-dialog"
+      aria-labelledby={titleId}
+      onCancel={(event) => {
+        event.preventDefault();
+        onCancel();
+      }}
+    >
+      <h2 id={titleId}>{title}</h2>
       <p>{body}</p>
       <ol>
         {changes.map((change) => (
@@ -48,10 +71,12 @@ export function CgDiffPreviewDialog({
         ))}
       </ol>
       <div className="cg-diff-preview-dialog__actions">
+        <CgButton autoFocus onClick={onCancel}>
+          {cancelLabel}
+        </CgButton>
         <CgButton variant="danger" onClick={onConfirm}>
           {confirmLabel}
         </CgButton>
-        <CgButton onClick={onCancel}>{cancelLabel}</CgButton>
       </div>
     </dialog>
   );

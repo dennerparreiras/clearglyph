@@ -1,8 +1,27 @@
 .cg-diff-preview-dialog {
-  width: min(100%, 36rem);
-  padding: var(--cg-space-4);
+  position: fixed;
+  inset: 50% auto auto 50%;
+  z-index: var(--cg-z-modal);
+  width: min(calc(100% - 2rem), 36rem);
+  max-block-size: calc(100dvh - 2rem);
+  overflow: auto;
+  margin: 0;
+  padding: var(--cg-space-5);
+  transform: translate(-50%, -50%);
+  color: var(--cg-color-ink);
+  background: var(--cg-color-surface-raised);
   border: var(--cg-border-1) solid var(--cg-color-border);
-  border-radius: var(--cg-radius-3);
+  border-radius: var(--cg-radius-4);
+  box-shadow: var(--cg-shadow-overlay);
+}
+
+.cg-diff-preview-dialog::backdrop {
+  background: var(--cg-color-overlay);
+  backdrop-filter: blur(0.25rem);
+}
+
+.cg-diff-preview-dialog h2 {
+  margin-block-start: 0;
 }
 
 .cg-diff-preview-dialog__actions {

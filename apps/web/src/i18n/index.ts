@@ -25,7 +25,7 @@ export async function initI18n(): Promise<typeof i18n> {
       supportedLngs: ['en', 'pt-BR', 'es'],
       interpolation: { escapeValue: true },
       detection: {
-        order: ['localStorage', 'navigator'],
+        order: ['localStorage'],
         lookupLocalStorage: 'cg.locale',
         caches: ['localStorage'],
       },

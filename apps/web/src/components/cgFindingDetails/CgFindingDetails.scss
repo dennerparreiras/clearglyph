@@ -1,7 +1,8 @@
 .cg-finding-details {
   padding: var(--cg-space-3);
   border: var(--cg-border-1) solid var(--cg-color-border);
-  border-radius: var(--cg-radius-2);
+  border-radius: var(--cg-radius-3);
+  background: var(--cg-color-brand-softer);
 }
 
 .cg-finding-details dt {
@@ -11,4 +12,13 @@
 .cg-finding-details dd {
   margin-inline-start: 0;
   font-family: var(--cg-font-mono);
+}
+
+.cg-finding-details dl,
+.cg-finding-details p {
+  margin-block-end: 0;
+}
+
+.cg-finding-details dl div + div {
+  margin-block-start: var(--cg-space-2);
 }

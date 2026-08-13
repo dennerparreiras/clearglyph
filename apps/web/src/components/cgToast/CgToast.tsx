@@ -14,6 +14,9 @@ export type CgToastProps = Readonly<{
  * @returns A status live region.
  */
 export function CgToast({ message, politeness = 'polite' }: CgToastProps): ReactNode {
+  if (message === '') {
+    return null;
+  }
   return (
     <div className="cg-toast" role="status" aria-live={politeness}>
       {message}

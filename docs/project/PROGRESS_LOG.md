@@ -101,3 +101,52 @@ This log is append-only. Corrections are new entries; existing history is not si
 - Discovered follow-ups: CG-025 CodeMirror/worker UI; CG-026 sharp brand derivatives; existing CG-021–CG-024 remain.
 - Outcome: CG-002 through CG-007 marked DONE with evidence. CG-008 remains IN_PROGRESS pending live preview, manual AT, and authorized production release.
 - Next action: Push `feat/mvp-product` and open one GitHub pull request.
+
+## 2026-08-12 23:05 BRT (UTC-03:00) — Post-implementation design and quality review started
+
+- Backlog: CG-027
+- Work performed:
+  - Confirmed the implementation is present on `feat/mvp-product` and the working tree is clean at the start of this review.
+  - Began a rendered mobile/desktop audit plus source, design-system, accessibility, test, and product-quality review.
+  - Loaded the image-generation workflow for project-bound visual assets and the browser workflow for local rendered verification.
+- Files affected: `docs/project/BACKLOG.md`, `docs/project/PROGRESS_LOG.md`; implementation changes pending audit.
+- Decisions:
+  - Rebuild the visual language around an accessible, sophisticated purple spectrum while preserving separate semantic success/warning/danger roles.
+  - Generate only supportive raster artwork; semantic UI, typography, icons, diagrams, and interaction states remain code-native and accessible.
+  - Preserve scientific/privacy boundaries and avoid adding trackers, persistence, or text-bearing generated imagery.
+- Validation performed:
+  - `git status --short --branch` — clean feature branch tracking `origin/feat/mvp-product` before this entry.
+  - Repository inventory reviewed — full React/Python MVP, 23 reusable `Cg*` packages, locale resources, tests, Storybook, PWA, API, and documentation are present.
+- Discovered follow-ups: Pending rendered/source audit.
+- Next action: Run the current app, capture the existing visual state, inventory systemic design and UX weaknesses, then update the canonical visual rules before implementation.
+
+## 2026-08-13 00:00 BRT (UTC-03:00) — Purple product-quality overhaul completed
+
+- Backlog: CG-026, CG-027; evidence updates for CG-003, CG-005, and CG-025
+- Work performed:
+  - Replaced the weak single-column presentation with a branded hero, clear inspect/clean/export hierarchy, responsive editor/findings workbench, grouped advanced actions, structured export cards, compact privacy disclosures, and cohesive footer/chrome.
+  - Introduced the documented deep-plum/violet visual foundation, Manrope Variable interface typography, JetBrains Mono inspection typography, semantic light/dark tokens, invariant chrome roles, restrained gradients/elevation, forced-colors handling, and mobile contrast scrims.
+  - Generated and integrated `clearglyph-hero-v2.png`, `clearglyph-empty-state-v2.png`, and `clearglyph-pwa-icon-v2.png` through the built-in image-generation workflow. Artwork contains no lettering or semantic-only content.
+  - Replaced placeholder asset copying with Sharp generation for AVIF/WebP/social/PWA derivatives and added a manifest/verifier for source and output hashes, dimensions, and byte sizes.
+  - Added `CgHero`; enhanced `CgTextInspector` with an exact UTF-16 visible character map; refined findings, empty, export, button, toolbar, dialog, header, privacy, toast, and theme surfaces.
+  - Fixed restore-original baseline loss, one-way export consent, empty toast output, duplicate summary/title IDs, offline export feedback, destructive clear confirmation, native dialog focus/Escape behavior, default-English first launch, and stale OpenAPI output.
+- Files affected: `apps/web/**`, `scripts/generate-brand-assets.mjs`, `scripts/verify-generated.mjs`, `shared/contracts/openapi.json`, `docs/design-system/**`, `docs/project/**`, `.cursor/rules/design-system/sass-bem.mdc`, workspace dependency manifests.
+- Decisions:
+  - Purple communicates brand/selection/focus/primary action only; success, review/warning, and destructive/error retain distinct green, amber, and red roles.
+  - The editable textarea remains the accessible default. The new marked map is a synchronized inspection aid; full CodeMirror editing decoration and worker threshold wiring remain CG-025.
+  - English is the deterministic first-launch locale. An explicit stored user choice persists; browser-language auto-selection no longer overrides the product default.
+  - Generated artwork remains decorative, optimized, checksum-verified, and removable without information loss.
+- Validation performed (Windows, 2026-08-13):
+  - Formatting, ESLint, Stylelint, TypeScript, Ruff format/lint, and mypy — pass.
+  - Documentation, policy synchronization, i18n parity, generated assets/OpenAPI, and security-header verification — pass.
+  - Frontend unit suite — 59 passed; 97.69% statements/lines, 94.96% branches, 97.27% functions.
+  - Python suite — 57 passed; 99.84% coverage.
+  - Browser suite — 1 passed; contract suites and critical frontend/Python mutation checks — pass.
+  - Story inventory — 24 packages; Storybook production build — pass.
+  - Playwright E2E — 4 passed across Chromium desktop and Pixel 5; dedicated PWA run — 2 passed.
+  - Frontend production build/PWA injectManifest — pass; initial JS 114.06 KiB gzip, CSS 5.59 KiB gzip, 22 precache entries / 748.61 KiB.
+  - `pnpm audit --prod`, Bandit, and `pip-audit` — no known vulnerabilities or reported issues.
+  - Rendered visual QA — 1440 × 1000 light/dark and 390 × 844 empty/populated marked states inspected; no blocking layout, contrast, crop, overflow, or theme inconsistency observed.
+- Discovered follow-ups: No new untracked follow-up. Existing CG-008 and CG-021 through CG-025 continue to cover authorized release, legal/human locale review, manual assistive-technology evidence, live Vercel proof, and full CodeMirror/worker integration.
+- Outcome: CG-026 and CG-027 marked `DONE`. The design overhaul and all defects found within its scope are implemented and verified.
+- Next action: Human reviewers should complete CG-021 through CG-024 before release; CG-025 remains the next product enhancement after that assurance work is scheduled.

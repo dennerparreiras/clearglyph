@@ -16,6 +16,7 @@ export type InspectorState = Readonly<{
   exportPrivacyAcknowledged: boolean;
   statusMessage: string;
   strictOpen: boolean;
+  clearOpen: boolean;
 }>;
 
 export type InspectorAction =
@@ -28,9 +29,10 @@ export type InspectorAction =
   | Readonly<{ type: 'restore' }>
   | Readonly<{ type: 'clear' }>
   | Readonly<{ type: 'toggleFallback' }>
-  | Readonly<{ type: 'acknowledgeExportPrivacy' }>
+  | Readonly<{ type: 'setExportPrivacyAcknowledged'; acknowledged: boolean }>
   | Readonly<{ type: 'setStatus'; message: string }>
-  | Readonly<{ type: 'setStrictOpen'; open: boolean }>;
+  | Readonly<{ type: 'setStrictOpen'; open: boolean }>
+  | Readonly<{ type: 'setClearOpen'; open: boolean }>;
 
 const MAX_HISTORY = 30;
 
@@ -46,6 +48,7 @@ export const initialInspectorState: InspectorState = {
   exportPrivacyAcknowledged: false,
   statusMessage: '',
   strictOpen: false,
+  clearOpen: false,
 };
 
 /**
@@ -60,6 +63,7 @@ export function inspectorReducer(state: InspectorState, action: InspectorAction)
     case 'setText':
       return {
         ...state,
+        originalText: state.past.length === 0 ? action.text : state.originalText,
         currentText: action.text,
         revision: state.revision + 1,
         selectedFindingId: null,
@@ -71,7 +75,6 @@ export function inspectorReducer(state: InspectorState, action: InspectorAction)
       const past = [...state.past, state.currentText].slice(-MAX_HISTORY);
       return {
         ...state,
-        originalText: state.originalText === '' ? action.text : state.originalText,
         currentText: action.text,
         past,
         future: [],
@@ -129,12 +132,14 @@ export function inspectorReducer(state: InspectorState, action: InspectorAction)
       };
     case 'toggleFallback':
       return { ...state, fallbackEditor: !state.fallbackEditor };
-    case 'acknowledgeExportPrivacy':
-      return { ...state, exportPrivacyAcknowledged: true };
+    case 'setExportPrivacyAcknowledged':
+      return { ...state, exportPrivacyAcknowledged: action.acknowledged };
     case 'setStatus':
       return { ...state, statusMessage: action.message };
     case 'setStrictOpen':
       return { ...state, strictOpen: action.open };
+    case 'setClearOpen':
+      return { ...state, clearOpen: action.open };
     default: {
       const exhaustive: never = action;
       return exhaustive;

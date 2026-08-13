@@ -41,7 +41,7 @@ describe('inspectorReducer', () => {
 
   it('covers restore, clear, fallback, privacy, and selection', () => {
     const committed = inspectorReducer(initialInspectorState, {
-      type: 'commitText',
+      type: 'setText',
       text: 'hello',
     });
     const next = inspectorReducer(committed, { type: 'commitText', text: 'hello!' });
@@ -55,12 +55,25 @@ describe('inspectorReducer', () => {
     expect(cleared.currentText).toBe('');
     const toggled = inspectorReducer(initialInspectorState, { type: 'toggleFallback' });
     expect(toggled.fallbackEditor).toBe(false);
-    const privacy = inspectorReducer(initialInspectorState, { type: 'acknowledgeExportPrivacy' });
+    const privacy = inspectorReducer(initialInspectorState, {
+      type: 'setExportPrivacyAcknowledged',
+      acknowledged: true,
+    });
     expect(privacy.exportPrivacyAcknowledged).toBe(true);
+    const privacyRevoked = inspectorReducer(privacy, {
+      type: 'setExportPrivacyAcknowledged',
+      acknowledged: false,
+    });
+    expect(privacyRevoked.exportPrivacyAcknowledged).toBe(false);
     const status = inspectorReducer(initialInspectorState, { type: 'setStatus', message: 'ok' });
     expect(status.statusMessage).toBe('ok');
     const strict = inspectorReducer(initialInspectorState, { type: 'setStrictOpen', open: true });
     expect(strict.strictOpen).toBe(true);
+    const clearOpen = inspectorReducer(initialInspectorState, {
+      type: 'setClearOpen',
+      open: true,
+    });
+    expect(clearOpen.clearOpen).toBe(true);
     const selected = inspectorReducer(initialInspectorState, {
       type: 'selectFinding',
       id: 'missing',
@@ -156,5 +169,18 @@ describe('inspectorReducer', () => {
       },
     });
     expect(stale.inspection).toBeNull();
+  });
+
+  it('preserves the pasted source as the restore baseline after transformations', () => {
+    const typed = inspectorReducer(initialInspectorState, {
+      type: 'setText',
+      text: '\uFEFFhello',
+    });
+    const cleaned = inspectorReducer(typed, { type: 'commitText', text: 'hello' });
+    const restored = inspectorReducer(cleaned, { type: 'restore' });
+
+    expect(typed.originalText).toBe('\uFEFFhello');
+    expect(cleaned.originalText).toBe('\uFEFFhello');
+    expect(restored.currentText).toBe('\uFEFFhello');
   });
 });

@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { postExport } from '../../../lib/api/apiClient';
@@ -41,7 +41,7 @@ describe('InspectorWorkspace', () => {
       0,
     );
     fireEvent.click(screen.getByRole('button', { name: 'Use marked editor' }));
-    fireEvent.click(screen.getByRole('radio', { name: 'Clean all flagged invisible artifacts' }));
+    expect(screen.getByLabelText(/visible character map/i)).toBeInTheDocument();
     fireEvent.change(editor, { target: { value: 'a\r\nb  ' } });
     fireEvent.click(screen.getByRole('button', { name: 'Normalize line endings to LF' }));
     fireEvent.click(screen.getByRole('button', { name: 'Normalize to NFC' }));
@@ -69,7 +69,15 @@ describe('InspectorWorkspace', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Clean all flagged invisible artifacts' }));
     fireEvent.click(screen.getByRole('button', { name: 'Confirm' }));
     fireEvent.click(screen.getByRole('button', { name: 'Clear' }));
-  });
+    const clearDialog = screen.getByRole('dialog', { name: 'Clear inspector?' });
+    fireEvent.click(within(clearDialog).getByRole('button', { name: 'Cancel' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Clear' }));
+    fireEvent.click(
+      within(screen.getByRole('dialog', { name: 'Clear inspector?' })).getByRole('button', {
+        name: 'Clear',
+      }),
+    );
+  }, 10_000);
 
   it('reports copy failure, export failure, and offline server exports', async () => {
     Object.defineProperty(navigator, 'clipboard', {

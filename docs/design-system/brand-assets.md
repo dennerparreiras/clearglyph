@@ -4,38 +4,44 @@
 
 - Name: ClearGlyph
 - Tagline: “See every character. Keep only what you mean.”
-- Personality: calm, precise, transparent, privacy-respecting, technically honest.
-- Working name only; legal/domain/package/social clearance is backlog item CG-009.
+- Personality: precise, calm, elegant, privacy-respecting, and technically honest.
+- Working name only; legal, domain, package, and social clearance remains backlog item CG-009.
 
-## Supplied master files
+## Active purple masters
 
-The master rasters currently remain at repository root until the web scaffold creates `apps/web/src/assets/brand/source/`.
+These versioned files are the active source assets. They live outside component packages so the deterministic build script can create web and install derivatives without importing multi-megabyte masters into the application bundle.
 
-| File                               |  Dimensions |     Bytes | SHA-256                                                            | Intended use                   |
-| ---------------------------------- | ----------: | --------: | ------------------------------------------------------------------ | ------------------------------ |
-| `clearglyph-pwa-icon-source.png`   | 1254 × 1254 | 1,215,418 | `45D27A41DA55B993C6548093324B8E45618FC761AB41FAE2EDAD56DBB66F581D` | PWA/favicon/install-art master |
-| `clearglyph-hero-illustration.png` | 1536 × 1024 | 1,515,508 | `3576CDF06202C98DA257B1B0DC2F4AF1C4B4CA0D0BE498C8A0A95D5BA3583649` | Hero/landing illustration      |
-| `clearglyph-empty-state.png`       | 1254 × 1254 |   891,701 | `8CF790111388F236DC7978400AD977BBCCCBEC60881B02A4E244DA2484E9B0ED` | Empty inspector/findings state |
+| Source file                                                      | SHA-256                                                            | Intended use                         |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------ |
+| `apps/web/src/assets/brand/source/clearglyph-pwa-icon-v2.png`    | `39ABDA2B54854488C61C5B9DF5971094B0458AD56466990817DFCDCB7E395AD1` | PWA, favicon, and header mark master |
+| `apps/web/src/assets/brand/source/clearglyph-hero-v2.png`        | `C19E4C884179232F383D0AD05E5AA1653A2A428671CB5BF53A2E7A75697C026A` | Product hero and social-card master  |
+| `apps/web/src/assets/brand/source/clearglyph-empty-state-v2.png` | `54DEA175093AEE43378F04F2EEBF646E058E53B2460A20BCC1E00A618BD1BD1D` | Empty findings illustration master   |
 
-Do not overwrite/regenerate masters without explicit approval. Before moving, verify hashes/dimensions and log the operation. Generate derivatives through a deterministic script and check them for drift.
+The original navy/mint masters remain preserved in the same directory and at repository root for provenance. They are not active runtime inputs. Do not overwrite any master; add a versioned source, record its hash and prompt, then intentionally switch the generator.
 
-## Required derivatives
+## Deterministic derivatives
 
-- PWA icons: 192 × 192, 512 × 512, maskable variants with central symbol inside safe area.
-- Favicons/platform icons derived from the master.
-- Responsive AVIF/WebP hero and empty-state files plus a justified fallback.
-- Deterministic Open Graph card using real rendered text plus supplied artwork; do not depend on generated-image lettering.
+`pnpm generated:write` runs `scripts/generate-brand-assets.mjs` through Sharp. It creates:
 
-Set intrinsic dimensions/aspect ratio. Lazy-load non-critical images; measure before lazy-loading visible hero/LCP artwork. Decorative images use `alt=""` and stay outside the accessibility tree.
+- `public/icons/favicon.png`, `icon-192.png`, `icon-512.png`, and a mask-safe `icon-maskable-512.png`;
+- responsive hero AVIF/WebP at 960 px;
+- empty-state AVIF/WebP at 480 px;
+- a 1200 × 630 WebP social card without generated lettering.
+
+`apps/web/src/assets/brand/generated-manifest.json` records output dimensions, byte sizes, and SHA-256 checksums. `pnpm generated:check` validates source hashes, derivative hashes, dimensions, and required generated contracts. Generated output drift is a failing gate.
+
+Set intrinsic image dimensions. The hero is eager because it participates in LCP; below-fold empty artwork is lazy. All current artwork is decorative, uses an empty alternative, and stays outside the accessibility tree. Text, findings, status, and controls remain meaningful if images fail or forced-colors mode hides them.
 
 ## Image-generation provenance
 
-Built-in image-generation mode was used.
+The built-in image-generation skill produced the active v2 masters on 2026-08-12.
 
-- Icon prompt: polished square app icon on midnight navy; magnifying lens intersects abstract text bars and reveals mint dots plus one amber hidden marker; centered mask-safe composition; no text, letters, numbers, border, or watermark. A targeted edit recomposed the source to exact 1:1 with equal padding and 48 px legibility.
-- Hero prompt: wide vector-like privacy/SaaS illustration; paragraph-like abstract lines inspected under a lens; hidden mint/amber/coral markers become visible and clean lines exit; off-white/pale-mint space; no people, logo, text, or watermark.
-- Empty-state prompt: compact square calm document surface with small lens and faint geometric hidden markers in the same palette/style; no text, logo, or watermark.
+- `clearglyph-hero-v2.png`: premium SaaS hero illustration in deep aubergine and luminous violet; frosted-glass scanning field over abstract ivory text lines revealing small violet particles; wide composition with focal detail on the right and negative space on the left; no text, logo, watermark, people, or literal UI screenshot.
+- `clearglyph-empty-state-v2.png`: compact pale-lavender and white empty-state illustration; frosted magnifier, abstract text bars, and subtle revealed particles; centered square composition; no text, logo, watermark, or people.
+- `clearglyph-pwa-icon-v2.png`: square mask-safe deep-plum app icon; geometric lens inspecting three abstract lines and three revealed dots; generous safe padding; no text, wordmark, watermark, or border.
+
+Generated imagery is never evidence that the product detects probabilistic AI authorship or watermarks. It only reinforces literal character inspection.
 
 ## License and ownership record
 
-Record the final project license, image-generation terms applicable to the account, self-hosted font licenses, source/derivative ownership, compression commands, and use locations before release. The generated assets are project masters; do not mix unknown third-party imagery into derivatives.
+Before release, record the final project license, image-generation terms applicable to the account, `@fontsource-variable` and font licenses, source/derivative ownership, Sharp version, and use locations. Do not mix unknown third-party imagery into the derivative pipeline.

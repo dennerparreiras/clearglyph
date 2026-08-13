@@ -14,6 +14,7 @@ import { CgFindingMarker } from './cgFindingMarker';
 import { CgFindingsSummary } from './cgFindingsSummary';
 import { CgFooter } from './cgFooter';
 import { CgHeader } from './cgHeader';
+import { CgHero } from './cgHero';
 import { CgIconButton } from './cgIconButton';
 import { CgInspectorToolbar } from './cgInspectorToolbar';
 import { CgLanguageSelector } from './cgLanguageSelector';
@@ -46,6 +47,7 @@ describe('design system packages', () => {
         }
         footer={<CgFooter />}
       >
+        <CgHero />
         <CgPrivacyNotice />
         <CgVisuallyHidden>Hidden label</CgVisuallyHidden>
       </CgAppShell>,
@@ -54,7 +56,7 @@ describe('design system packages', () => {
       'href',
       '#inspector',
     );
-    expect(screen.getByRole('heading', { name: 'Text inspector' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'See every character.' })).toBeInTheDocument();
     expect(screen.getByText(/does not prove/i)).toBeInTheDocument();
     expect(screen.getByRole('status')).toHaveTextContent(/offline/i);
     await user.selectOptions(screen.getByLabelText('Language'), 'es');

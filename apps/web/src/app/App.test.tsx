@@ -16,7 +16,7 @@ vi.mock('../lib/pwa/registerAppUpdate', () => ({
 describe('App', () => {
   it('renders the inspector shell', () => {
     render(<App />);
-    expect(screen.getByRole('heading', { name: 'Text inspector' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'See every character.' })).toBeInTheDocument();
     expect(screen.getByText(/does not prove/i)).toBeInTheDocument();
   });
 

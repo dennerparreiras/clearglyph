@@ -21,3 +21,23 @@ export const Default: Story = {
     describedBy: 'help',
   },
 };
+
+export const Marked: Story = {
+  args: {
+    value: 'Hello\u200Bworld',
+    onChange: () => undefined,
+    findingCount: 1,
+    selectedId: null,
+    fallback: false,
+    describedBy: 'help-marked',
+    markers: [
+      {
+        id: 'zwsp-1',
+        utf16Start: 5,
+        utf16End: 6,
+        label: 'U+200B',
+        title: 'U+200B ZERO WIDTH SPACE',
+      },
+    ],
+  },
+};

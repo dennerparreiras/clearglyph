@@ -1,10 +1,12 @@
 .cg-footer {
-  padding: var(--cg-space-4);
-  color: var(--cg-color-muted);
-  border-block-start: var(--cg-border-1) solid var(--cg-color-border);
+  padding: var(--cg-space-6) var(--cg-space-4);
+  color: var(--cg-color-on-chrome-muted);
+  background: var(--cg-color-chrome);
+  border-block-start: var(--cg-border-1) solid var(--cg-color-chrome-border);
 }
 
 .cg-footer p {
   width: min(100%, var(--cg-readable));
   margin-inline: auto;
+  text-align: center;
 }

@@ -7,5 +7,16 @@
 
 .cg-language-selector select {
   min-block-size: var(--cg-target);
-  min-inline-size: 10rem;
+  min-inline-size: 9.5rem;
+  padding-inline: var(--cg-space-3);
+  border: var(--cg-border-1) solid var(--cg-color-chrome-control-border);
+  border-radius: var(--cg-radius-2);
+  background: var(--cg-color-chrome-control);
+  color: inherit;
+  cursor: pointer;
+}
+
+.cg-language-selector option {
+  color: var(--cg-color-ink);
+  background: var(--cg-color-surface);
 }
