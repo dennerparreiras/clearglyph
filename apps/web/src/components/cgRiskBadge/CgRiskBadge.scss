@@ -1,0 +1,22 @@
+.cg-risk-badge {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 1.5rem;
+  padding-inline: var(--cg-space-2);
+  border-radius: var(--cg-radius-pill);
+  border: var(--cg-border-1) solid var(--cg-color-border);
+  font-size: 0.875rem;
+}
+
+.cg-risk-badge--high {
+  border-color: var(--cg-color-danger);
+}
+
+.cg-risk-badge--medium {
+  border-color: var(--cg-color-warning);
+}
+
+.cg-risk-badge--low,
+.cg-risk-badge--info {
+  border-color: var(--cg-color-info);
+}

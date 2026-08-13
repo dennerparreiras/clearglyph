@@ -1,0 +1,1 @@
+export { CgFooter } from './CgFooter';

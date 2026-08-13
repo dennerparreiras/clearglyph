@@ -1,0 +1,53 @@
+{
+  "problemTypeBase": "https://clearglyph.app/problems/",
+  "codes": [
+    {
+      "code": "payload_too_large",
+      "status": 413
+    },
+    {
+      "code": "scalar_limit_exceeded",
+      "status": 413
+    },
+    {
+      "code": "unsupported_media_type",
+      "status": 415
+    },
+    {
+      "code": "method_not_allowed",
+      "status": 405
+    },
+    {
+      "code": "origin_forbidden",
+      "status": 403
+    },
+    {
+      "code": "validation_error",
+      "status": 422
+    },
+    {
+      "code": "invalid_filename",
+      "status": 422
+    },
+    {
+      "code": "unsupported_locale",
+      "status": 422
+    },
+    {
+      "code": "unsupported_format",
+      "status": 422
+    },
+    {
+      "code": "unsupported_pdf_glyphs",
+      "status": 422
+    },
+    {
+      "code": "timeout",
+      "status": 504
+    },
+    {
+      "code": "generation_failed",
+      "status": 500
+    }
+  ]
+}

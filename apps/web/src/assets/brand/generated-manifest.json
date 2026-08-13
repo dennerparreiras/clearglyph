@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "generator": "scripts/generate-brand-assets.mjs",
+  "sharpVersion": "0.35.3",
+  "sources": [
+    {
+      "file": "apps/web/src/assets/brand/source/clearglyph-pwa-icon-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1773851,
+      "sha256": "39ABDA2B54854488C61C5B9DF5971094B0458AD56466990817DFCDCB7E395AD1"
+    },
+    {
+      "file": "apps/web/src/assets/brand/source/clearglyph-hero-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1721462,
+      "sha256": "C19E4C884179232F383D0AD05E5AA1653A2A428671CB5BF53A2E7A75697C026A"
+    },
+    {
+      "file": "apps/web/src/assets/brand/source/clearglyph-empty-state-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1354342,
+      "sha256": "54DEA175093AEE43378F04F2EEBF646E058E53B2460A20BCC1E00A618BD1BD1D"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "apps/web/public/icons/favicon.png",
+      "width": 64,
+      "height": 64,
+      "bytes": 4558,
+      "sha256": "AB7216D2BA38839F6905F936B03F3B3C8288E4B879FD6A3F65FD14CD10EAE546"
+    },
+    {
+      "file": "apps/web/public/icons/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "bytes": 19533,
+      "sha256": "0BC7FCF3680871D0BDB2B00BCCA57C60AA1156DE56B6DE7D0D2802C5C3F61E36"
+    },
+    {
+      "file": "apps/web/public/icons/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 85812,
+      "sha256": "8688E7137247D1C7BC91AFCEBE4D6178DBE3D7DF5FAD67E6EB0743D9FBE174EF"
+    },
+    {
+      "file": "apps/web/public/icons/icon-maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 55508,
+      "sha256": "AA3B6CA2F00A9D33E8A734A013985B14D9EA786D0F5A35F79A1D7A117457EC55"
+    },
+    {
+      "file": "apps/web/public/brand/clearglyph-hero-960.avif",
+      "width": 960,
+      "height": 640,
+      "bytes": 17556,
+      "sha256": "AB4E6E37E87CBD521AA50572D0169E1BBE04ACF8653BC5E1B84D042B40A682A4"
+    },
+    {
+      "file": "apps/web/public/brand/clearglyph-hero-960.webp",
+      "width": 960,
+      "height": 640,
+      "bytes": 22140,
+      "sha256": "8CC67724737D19401EB6A2F4A9305F155CE5789419BD7B11A0A399B5A08F2A80"
+    },
+    {
+      "file": "apps/web/public/brand/clearglyph-empty-480.avif",
+      "width": 480,
+      "height": 480,
+      "bytes": 3824,
+      "sha256": "FE99771AB1BC7B74A4029793B427C5F2D42614DED84C628FB88BC9B96FCA3FA5"
+    },
+    {
+      "file": "apps/web/public/brand/clearglyph-empty-480.webp",
+      "width": 480,
+      "height": 480,
+      "bytes": 4178,
+      "sha256": "39C1D00CC7E6226993F1240123E8F04729E602646FA62AE6431EDD7CD13657E6"
+    },
+    {
+      "file": "apps/web/public/brand/clearglyph-social-card.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 29828,
+      "sha256": "9F05636E0B52A8C90D2E01013699E4E0103CE57794B4C7472350BE4FD74D20EA"
+    }
+  ]
+}

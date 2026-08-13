@@ -1,0 +1,17 @@
+---
+description: Unicode data, classification, coordinates, contextual cleaning, and scientific-claim rules.
+globs: "{apps/web/src/features/inspector,shared/unicode,shared/fixtures,scripts}/**/*"
+alwaysApply: false
+---
+
+# Unicode engine
+
+Canonical sources: `docs/architecture/unicode-engine.md`, `docs/product/unicode-taxonomy.md`, and `docs/research/unicode-and-watermarks.md`.
+
+- Generate classification from pinned/checksummed official Unicode data; commit schema-validated deterministic manifests; never runtime-fetch or use a casual hand list as authority.
+- Model severity, safe disposition, confidence, and reason separately. No finding infers authorship/provider/statistical watermark.
+- Track UTF-16 ranges plus scalar/grapheme/line/column; handle unpaired surrogates; do not equate string length with code points.
+- Safe clean preserves valid emoji/joiner/variation/tag, orthographic joiner, relevant ZWSP, valid bidi, meaningful space, and permitted newline/tab contexts. Ambiguity is `review`.
+- Strict clean is diffed, confirmed, reversible, and does not auto-replace confusables. NFC/NFKC are separate explicit commands.
+- Apply source-validated non-overlapping edits safely. Scanner is linear; no catastrophic regex/repeated slicing.
+- Require complete multilingual corpus, exact range fixtures, property/parity/mutation tests, 100% critical coverage, worker stale-revision tests, and benchmarks.

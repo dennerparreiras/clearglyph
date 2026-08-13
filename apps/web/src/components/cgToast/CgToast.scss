@@ -1,0 +1,9 @@
+.cg-toast {
+  min-block-size: var(--cg-target);
+  padding: var(--cg-space-3);
+  border: var(--cg-border-1) solid var(--cg-color-border);
+  border-radius: var(--cg-radius-3);
+  background-color: var(--cg-color-info-soft);
+  color: var(--cg-color-info);
+  font-weight: 650;
+}

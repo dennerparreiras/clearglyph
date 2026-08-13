@@ -1,4 +1,75 @@
+# Dependencies and environments
+node_modules/
+.venv/
+.python-version.local
+.uv-cache/
+
+# Build and generated local output
+dist/
+build/
+storybook-static/
+apps/web/dev-dist/
+apps/web/public/dev-dist/
+.vercel/
+.turbo/
+
+# Tests, coverage, and mutation
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.stryker-tmp/
+reports/mutation/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Logs and OS
+*.log
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+
+# Tool caches
 .sass-cache/
 *.css.map
 *.sass.map
 *.scss.map
+.eslintcache
+.stylelintcache
+.prettiercache
+.cache/
+.parcel-cache/
+.pnpm-store/
+.pnpm-debug.log
+
+# Temporary exports and personal fixtures
+tmp/
+temp/
+*.local.docx
+*.local.pdf
+private-fixtures/

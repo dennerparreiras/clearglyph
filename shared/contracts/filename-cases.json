@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "id": "empty-uses-default",
+      "input": "",
+      "expectedBase": "clearglyph-cleaned"
+    },
+    {
+      "id": "plain-ascii",
+      "input": "notes",
+      "expectedBase": "notes"
+    },
+    {
+      "id": "strips-controls-and-crlf",
+      "input": "a\r\nb\u0000c",
+      "expectedBase": "abc"
+    },
+    {
+      "id": "blocks-path-traversal",
+      "input": "..\\..\\windows\\system32",
+      "expectedBase": "windows-system32"
+    },
+    {
+      "id": "blocks-absolute-path",
+      "input": "/etc/passwd",
+      "expectedBase": "etc-passwd"
+    },
+    {
+      "id": "reserved-con",
+      "input": "CON",
+      "expectedBase": "file-con"
+    },
+    {
+      "id": "reserved-com1",
+      "input": "com1.txt",
+      "expectedBase": "file-com1.txt"
+    },
+    {
+      "id": "trailing-dot-space",
+      "input": "report. ",
+      "expectedBase": "report"
+    },
+    {
+      "id": "header-injection",
+      "input": "name\r\nContent-Type: text/html",
+      "expectedBase": "nameContent-Type text-html"
+    },
+    {
+      "id": "length-cap",
+      "input": "abcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ-extra-extra-extraX",
+      "expectedBase": "abcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ-extra-extra-extra"
+    }
+  ]
+}

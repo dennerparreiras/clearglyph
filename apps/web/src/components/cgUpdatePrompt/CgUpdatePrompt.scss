@@ -1,0 +1,9 @@
+.cg-update-prompt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cg-space-2);
+  align-items: center;
+  padding: var(--cg-space-3);
+  background-color: var(--cg-color-surface);
+  border-block-end: var(--cg-border-1) solid var(--cg-color-border);
+}

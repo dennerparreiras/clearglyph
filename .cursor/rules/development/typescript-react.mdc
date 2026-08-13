@@ -1,0 +1,19 @@
+---
+description: TypeScript, React, state, effects, and TSDoc standards.
+globs: "apps/web/**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# TypeScript and React
+
+Canonical sources: `docs/policy/development-rules.md`, `docs/policy/file-and-folder-standards.md`, and `docs/architecture/frontend.md`.
+
+- Enable maximum practical strictness. External data begins as `unknown` and is validated/narrowed.
+- Do not use `any`, `as any`, unproven non-null assertions, `@ts-ignore`, untracked `@ts-expect-error`, broad casts, or unvalidated `JSON.parse`.
+- Exported symbols have explicit return types and useful TSDoc. Document invariants, side effects, params/returns/throws, examples, security/privacy, complexity, and lifecycle as applicable.
+- TSX contains semantic composition and narrow orchestration only. Move pure rules to domain modules with colocated tests; styles to SCSS; transport to typed services.
+- Components never call `fetch`; use the typed API client.
+- Effects synchronize external systems only, use complete dependencies, cleanup, and Strict Mode-safe behavior.
+- Prefer local state/reducers. Add a global-state dependency only through an evidenced ADR.
+- Render inspected/localized content as text. No `dangerouslySetInnerHTML`, runtime Markdown/HTML rendering, `eval`, or dynamic code.
+- Update tests/docs/i18n/backlog/progress log in the same change.

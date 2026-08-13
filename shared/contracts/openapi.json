@@ -1,0 +1,345 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ClearGlyph API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Health",
+        "description": "Return process liveness and public version metadata.\n\nReturns:\n    Status, app version, build id, and Unicode policy version.",
+        "operationId": "health_api_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/metadata": {
+      "get": {
+        "summary": "Metadata",
+        "description": "Describe supported formats, locales, and application limits.\n\nReturns:\n    Content-free capability document. No user text is included.",
+        "operationId": "metadata_api_metadata_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MetadataResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/exports/docx": {
+      "post": {
+        "summary": "Export Docx",
+        "description": "Generate a macro-free DOCX attachment from the current text.\n\nArgs:\n    payload: Strict JSON body. Extra fields are rejected.\n    request: Used only for the correlation identifier already stored on state.\n\nReturns:\n    In-memory attachment with ``no-store`` caching.\n\nRaises:\n    ApiError: Mapped validation or generation failure.",
+        "operationId": "export_docx_api_exports_docx_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExportRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/exports/pdf": {
+      "post": {
+        "summary": "Export Pdf",
+        "description": "Generate a PDF attachment or fail with unsupported-glyph details.\n\nArgs:\n    payload: Strict JSON body. Extra fields are rejected.\n    request: Used only to keep the handler signature consistent.\n\nReturns:\n    In-memory PDF attachment.\n\nRaises:\n    ApiError: When glyphs are unsupported or generation fails.",
+        "operationId": "export_pdf_api_exports_pdf_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExportRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ExportOptions": {
+        "properties": {
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          },
+          "pageSize": {
+            "type": "string",
+            "enum": [
+              "A4",
+              "Letter"
+            ],
+            "title": "Pagesize",
+            "default": "A4"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "ExportOptions",
+        "description": "Optional document generation settings.\n\nJSON field names match the shared OpenAPI contract (camelCase). Domain\ncode reads these transport names directly so FastAPI/Pydantic v2 does not\nwrap ``Field(alias=...)`` as TypeAdapter metadata.\n\nAttributes:\n    title: Optional document title. Never copied into unsafe metadata fields.\n    pageSize: PDF page size. Ignored for DOCX."
+      },
+      "ExportRequest": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "filenameBase": {
+            "type": "string",
+            "title": "Filenamebase",
+            "default": "clearglyph-cleaned"
+          },
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en",
+              "pt-BR",
+              "es"
+            ],
+            "title": "Locale",
+            "default": "en"
+          },
+          "options": {
+            "$ref": "#/components/schemas/ExportOptions"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "title": "ExportRequest",
+        "description": "JSON body for server document generation.\n\nOnly the current text is accepted. Findings and original text are rejected\nas unknown fields because extras are forbidden."
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "HealthResponse": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "const": "ok",
+            "title": "Status"
+          },
+          "appVersion": {
+            "type": "string",
+            "title": "Appversion"
+          },
+          "buildId": {
+            "type": "string",
+            "title": "Buildid"
+          },
+          "unicodeVersion": {
+            "type": "string",
+            "title": "Unicodeversion"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "status",
+          "appVersion",
+          "buildId",
+          "unicodeVersion"
+        ],
+        "title": "HealthResponse",
+        "description": "Content-free liveness document."
+      },
+      "MetadataResponse": {
+        "properties": {
+          "unicodeVersion": {
+            "type": "string",
+            "title": "Unicodeversion"
+          },
+          "appVersion": {
+            "type": "string",
+            "title": "Appversion"
+          },
+          "locales": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "en",
+                "pt-BR",
+                "es"
+              ]
+            },
+            "type": "array",
+            "title": "Locales"
+          },
+          "localFormats": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Localformats"
+          },
+          "serverFormats": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "docx",
+                "pdf"
+              ]
+            },
+            "type": "array",
+            "title": "Serverformats"
+          },
+          "maxInputBytes": {
+            "type": "integer",
+            "title": "Maxinputbytes"
+          },
+          "maxScalarCount": {
+            "type": "integer",
+            "title": "Maxscalarcount"
+          },
+          "pageSizes": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "A4",
+                "Letter"
+              ]
+            },
+            "type": "array",
+            "title": "Pagesizes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "unicodeVersion",
+          "appVersion",
+          "locales",
+          "localFormats",
+          "serverFormats",
+          "maxInputBytes",
+          "maxScalarCount",
+          "pageSizes"
+        ],
+        "title": "MetadataResponse",
+        "description": "Public export capability advertisement."
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

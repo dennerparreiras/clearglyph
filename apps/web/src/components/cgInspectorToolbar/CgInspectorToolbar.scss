@@ -1,0 +1,11 @@
+.cg-inspector-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cg-space-2);
+}
+
+.cg-inspector-toolbar .cg-button {
+  min-block-size: 2.5rem;
+  padding-inline: var(--cg-space-3);
+  font-size: var(--cg-text-sm);
+}

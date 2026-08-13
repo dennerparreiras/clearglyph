@@ -1,0 +1,10 @@
+.cg-finding-marker {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 1.25rem;
+  padding-inline: var(--cg-space-1);
+  border: var(--cg-border-1) dashed var(--cg-color-warning);
+  border-radius: var(--cg-radius-1);
+  font-family: var(--cg-font-mono);
+  font-size: 0.75rem;
+}

@@ -1,0 +1,13 @@
+.cg-theme-toggle {
+  display: inline-flex;
+}
+
+.cg-theme-toggle .cg-button {
+  border-color: var(--cg-color-chrome-control-border);
+  color: inherit;
+  background: var(--cg-color-chrome-control);
+}
+
+.cg-theme-toggle .cg-button:hover {
+  background: var(--cg-color-chrome-control-hover);
+}

@@ -1,0 +1,16 @@
+---
+description: Keeps operational agent rules synchronized with canonical ClearGlyph documentation.
+alwaysApply: true
+---
+
+# Policy synchronization
+
+Canonical authority is `docs/`, led by `docs/policy/development-rules.md`. `AGENTS.md` and `.cursor/rules/**/*.mdc` are summaries only.
+
+- Read `docs/README.md` and relevant canonical docs before acting.
+- If a rule conflicts with canonical docs, follow the higher-precedence canonical source and update this rule in the same change.
+- Every new/renamed canonical document must be linked from `docs/README.md`.
+- Policy changes update `AGENTS.md`, affected `.mdc` summaries, backlog, and append-only progress log together.
+- Run the policy/document link/sync checks before completion.
+
+Authority: latest explicit developer instruction → `docs/policy/development-rules.md` → focused policies → other `docs/` → agent/rule summaries → mega prompt.

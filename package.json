@@ -1,0 +1,44 @@
+{
+  "name": "clearglyph",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Privacy-first inspector for literal hidden and unusual Unicode characters.",
+  "packageManager": "pnpm@11.20.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=11.0.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @clearglyph/web build",
+    "dev": "pnpm --filter @clearglyph/web dev",
+    "preview": "pnpm --filter @clearglyph/web preview",
+    "api:dev": "uv run uvicorn api.app.main:app --reload --host 127.0.0.1 --port 8000",
+    "format": "prettier --write . && uv run ruff format .",
+    "format:check": "prettier --check . && uv run ruff format --check .",
+    "lint": "pnpm --filter @clearglyph/web lint && uv run ruff check .",
+    "stylelint": "pnpm --filter @clearglyph/web stylelint",
+    "typecheck": "pnpm --filter @clearglyph/web typecheck && uv run mypy api tests",
+    "docs:verify": "node scripts/verify-doc-links.mjs && node scripts/verify-policy-sync.mjs",
+    "i18n:verify": "node scripts/verify-i18n.mjs",
+    "unicode:verify": "uv run python scripts/sync_unicode_data.py --verify",
+    "generated:check": "node scripts/verify-generated.mjs && uv run python scripts/export_openapi.py --check",
+    "generated:write": "uv run python scripts/sync_unicode_data.py --offline && uv run python scripts/export_openapi.py && node scripts/generate-brand-assets.mjs",
+    "test:unit": "pnpm --filter @clearglyph/web test:unit && uv run pytest --cov=api --cov-report=term-missing --cov-fail-under=95",
+    "test:browser": "pnpm --filter @clearglyph/web test:browser",
+    "test:storybook": "pnpm --filter @clearglyph/web test:storybook",
+    "test:e2e": "pnpm --filter @clearglyph/web test:e2e",
+    "test:headers": "node scripts/verify-security-headers.mjs",
+    "test:pwa": "pnpm --filter @clearglyph/web test:pwa",
+    "test:contracts": "uv run pytest tests/contracts -q && pnpm --filter @clearglyph/web test:contracts",
+    "test:mutation:critical": "pnpm --filter @clearglyph/web test:mutation:critical && uv run python scripts/run_python_mutation.py",
+    "storybook": "pnpm --filter @clearglyph/web storybook",
+    "storybook:build": "pnpm --filter @clearglyph/web storybook:build",
+    "security:frontend": "pnpm audit --prod --audit-level=high",
+    "security:python": "uv run bandit -r api && uv run pip-audit",
+    "prepare:hooks": "node scripts/verify-generated.mjs --quiet"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "sharp": "^0.35.3"
+  }
+}

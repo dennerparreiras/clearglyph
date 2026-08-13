@@ -1,0 +1,16 @@
+.cg-disclosure {
+  border-block-start: var(--cg-border-1) solid var(--cg-color-border);
+}
+
+.cg-disclosure summary {
+  min-block-size: var(--cg-target);
+  padding-block: var(--cg-space-3);
+  color: var(--cg-color-brand-text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cg-disclosure__body {
+  padding-block: 0 var(--cg-space-2);
+  color: var(--cg-color-muted);
+}

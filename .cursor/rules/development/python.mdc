@@ -1,0 +1,18 @@
+---
+description: Python, FastAPI, Pydantic, document generation, typing, and docstring standards.
+globs: "{api,tests}/**/*.py"
+alwaysApply: false
+---
+
+# Python and FastAPI
+
+Canonical sources: `docs/policy/development-rules.md`, `docs/policy/security.md`, and `docs/architecture/python-api.md`.
+
+- Use Vercel-supported stable Python, `uv` lock, Ruff, mypy strict, pytest/Hypothesis/HTTPX, Bandit, and `pip-audit`.
+- Use complete annotations and strict Pydantic v2 schemas with `extra='forbid'`; domain functions accept validated typed values.
+- Public modules/classes/functions/routes/validators/exporters require English docstrings covering parameters, returns, exceptions, privacy, complexity/resource behavior.
+- Routes validate/orchestrate; domain services decide/generate. Do not place document layout in routes.
+- Generate in memory; user input never becomes path, template, command, raw XML/HTML, header name, log format, import, or URL.
+- Do not use broad `Any`, unexplained ignores, mutable defaults, unsafe deserialization, shell execution, swallowed/broad exceptions, or content logging.
+- Return safe problem details; release buffers/resources on every path; enforce exact methods/content type/origin/limits/timeouts.
+- Inspect generated documents for active/remote content and parse round-trip them in tests.

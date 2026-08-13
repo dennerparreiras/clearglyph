@@ -1,0 +1,16 @@
+{
+  "maxInputBytes": 1048576,
+  "maxScalarCount": 500000,
+  "maxFilenameBaseLength": 80,
+  "maxTitleLength": 120,
+  "maxUndoEntries": 30,
+  "maxUndoBytes": 5242880,
+  "maxDecoratedFindings": 2000,
+  "workerThresholdUtf16": 8192,
+  "analysisDebounceMs": 150,
+  "requestTimeoutMs": 25000,
+  "supportedLocales": ["en", "pt-BR", "es"],
+  "supportedPageSizes": ["A4", "Letter"],
+  "localExportFormats": ["txt", "md", "mdc", "doc"],
+  "serverExportFormats": ["docx", "pdf"]
+}

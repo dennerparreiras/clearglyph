@@ -1,0 +1,28 @@
+# Component Documentation Index
+
+Reusable `Cg*` packages. Each package has TSX, SCSS/BEM, tests or stories, TSDoc, a public `index.ts`, and a short document here.
+
+- [CgAppShell](cg-app-shell.md)
+- [CgButton](cg-button.md)
+- [CgCleaningModeSelector](cg-cleaning-mode-selector.md)
+- [CgDiffPreviewDialog](cg-diff-preview-dialog.md)
+- [CgDisclosure](cg-disclosure.md)
+- [CgExportMenu](cg-export-menu.md)
+- [CgFindingDetails](cg-finding-details.md)
+- [CgFindingList](cg-finding-list.md)
+- [CgFindingMarker](cg-finding-marker.md)
+- [CgFindingsSummary](cg-findings-summary.md)
+- [CgFooter](cg-footer.md)
+- [CgHeader](cg-header.md)
+- [CgHero](cg-hero.md)
+- [CgIconButton](cg-icon-button.md)
+- [CgInspectorToolbar](cg-inspector-toolbar.md)
+- [CgLanguageSelector](cg-language-selector.md)
+- [CgOfflineBanner](cg-offline-banner.md)
+- [CgPrivacyNotice](cg-privacy-notice.md)
+- [CgRiskBadge](cg-risk-badge.md)
+- [CgTextInspector](cg-text-inspector.md)
+- [CgThemeToggle](cg-theme-toggle.md)
+- [CgToast](cg-toast.md)
+- [CgUpdatePrompt](cg-update-prompt.md)
+- [CgVisuallyHidden](cg-visually-hidden.md)

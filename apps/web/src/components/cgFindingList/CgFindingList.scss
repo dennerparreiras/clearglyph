@@ -1,0 +1,44 @@
+.cg-finding-list h2,
+.cg-finding-details h2 {
+  margin: 0 0 var(--cg-space-3);
+  color: var(--cg-color-ink-strong);
+  font-size: var(--cg-text-lg);
+}
+
+.cg-finding-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--cg-space-2);
+}
+
+.cg-finding-list__item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-block-size: var(--cg-target);
+  padding: var(--cg-space-2);
+  border: var(--cg-border-1) solid var(--cg-color-border);
+  border-radius: var(--cg-radius-2);
+  background: var(--cg-color-surface);
+  color: var(--cg-color-ink);
+  text-align: start;
+  cursor: pointer;
+  transition:
+    border-color var(--cg-duration-fast) var(--cg-ease),
+    background-color var(--cg-duration-fast) var(--cg-ease);
+}
+
+.cg-finding-list__item:hover {
+  border-color: var(--cg-color-brand);
+  background: var(--cg-color-brand-softer);
+}
+
+.cg-finding-list__item--selected {
+  border-width: var(--cg-border-2);
+  border-color: var(--cg-color-brand);
+  background: var(--cg-color-brand-soft);
+}

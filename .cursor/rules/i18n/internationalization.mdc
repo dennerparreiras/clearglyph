@@ -1,0 +1,17 @@
+---
+description: English-default en/pt-BR/es localization and copy-contract rules.
+globs: "apps/web/**/*.{ts,tsx,json}"
+alwaysApply: false
+---
+
+# Internationalization
+
+Canonical sources: `docs/policy/development-rules.md` and `docs/product/copy-and-claims.md`.
+
+- All user copy, accessibility labels, errors, metadata, PWA text, and export messages use semantic namespaced i18n keys.
+- English is default/fallback; `en`, `pt-BR`, and `es` are complete and human-reviewed.
+- Use full sentences, plural/select support, named escaped interpolation, locale-aware `Intl`, and identical placeholder contracts. Do not concatenate translated fragments.
+- Update document `lang`; persist locale/theme only, never inspected text.
+- Run key/extra/blank/interpolation/locale verification and pseudo-locale/35% expansion tests.
+- Product claims remain equally cautious in every language: no authorship, provider, universal watermark-removal, or unsafe-character blanket claim.
+- Developer comments/docs/TSDoc/docstrings remain English.
