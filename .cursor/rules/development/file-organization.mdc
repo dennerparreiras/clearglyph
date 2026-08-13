@@ -1,0 +1,18 @@
+---
+description: Canonical ownership, naming, dependency direction, and colocated artifact rules.
+globs: "{apps,api,shared,scripts}/**/*"
+alwaysApply: false
+---
+
+# File organization
+
+Canonical source: `docs/policy/file-and-folder-standards.md`.
+
+- Use bounded domain names; no generic `utils`, `helpers`, `common`, or `misc` dumping grounds.
+- React reusable UI lives in `components/cg*/` with TSX, SCSS, tests, stories, optional pure rules/tests/types, and explicit `index.ts` API.
+- Pure rules are framework independent and colocated with tests. TSX owns JSX; SCSS owns styles; hooks own lifecycle; services own boundaries.
+- FastAPI routes are thin; schemas own transport contracts; domain export modules own rules/builders.
+- Shared contains machine-readable versioned contracts/data/fixtures, not faux cross-language source.
+- No broad `export *`, circular imports, cross-package internal imports/selectors, or side effects hidden in types/barrels.
+- Review decomposition around 250-line TSX/400-line cohesive logic, splitting by responsibility.
+- New folders/exceptions require documented ownership and policy/ADR updates.

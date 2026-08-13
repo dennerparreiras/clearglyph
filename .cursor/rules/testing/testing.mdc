@@ -1,0 +1,17 @@
+---
+description: Test layering, Unicode corpus, coverage, mutation, and no-bypass requirements.
+globs: "{apps,api,tests,shared}/**/*.{ts,tsx,py,json}"
+alwaysApply: false
+---
+
+# Testing
+
+Canonical sources: `docs/policy/testing.md`, `docs/quality/test-matrix.md`, and `docs/quality/quality-gates.md`.
+
+- Test pure rules at the lowest layer with positive/negative/boundary/malformed/large/no-op cases and Arrange–Act–Assert.
+- Use fast-check/Hypothesis for arbitrary Unicode and invariants: non-mutation, idempotence, valid/non-overlapping edits, safe preservation, coordinate round trips, stale-worker rejection, determinism.
+- Critical Unicode/clean/edit/filename/export-security/privacy modules require 100% statements/branches/functions/lines and mutation tests. Global minimum: 95% statements/lines, 90% branches/functions.
+- Browser tests prove editor, IME, clipboard, focus, accessibility, i18n, worker, and responsive behavior. API tests prove schemas/methods/origins/limits/headers/errors/artifact parsing.
+- E2E uses a production build and covers PWA/offline/update, mobile/desktop, three locales, server exports, and security/privacy smoke.
+- Never skip/focus/quarantine to pass, fake assertions, blindly update snapshots, mock the rule under test, lower thresholds, or exclude hard production code.
+- A timeout/OOM/failure remains incomplete and is logged/backlogged with diagnosis.

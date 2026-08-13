@@ -1,0 +1,18 @@
+---
+description: WCAG 2.2 AA, keyboard, screen reader, responsive, focus, and manual verification rules.
+globs: "apps/web/**/*.{ts,tsx,scss,json}"
+alwaysApply: false
+---
+
+# Accessibility
+
+Canonical source: `docs/accessibility/accessibility-standard.md`.
+
+- WCAG 2.2 AA is mandatory; automation does not replace manual assistive-technology testing.
+- Use semantic HTML, logical landmarks/headings/order, skip link, visible focus, complete keyboard support, no traps, and focus restoration.
+- Primary controls are ≥ 44 × 44 CSS px; body text/graphics meet 4.5:1/3:1; color is never the sole signal.
+- Support 320 CSS px reflow, 400% zoom, text-spacing overrides, reduced motion, forced colors, touch, and long localized copy.
+- Labels are visible; placeholders are not labels. Associate/announce errors and preserve input.
+- Rich editor has label/instructions, standard editing/IME, semantic complete findings list, direct navigation, live debounced status, and tested plain-text fallback where needed.
+- Dialog/menu/toast patterns expose names/states, keyboard/Escape, initial/return focus, and non-transient critical status.
+- Add component/page tests and update the manual test matrix/backlog/progress log.

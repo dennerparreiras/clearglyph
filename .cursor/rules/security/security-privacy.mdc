@@ -1,0 +1,18 @@
+---
+description: Security, privacy, API, browser, output, cache, and threat-model rules.
+globs: "{apps,api,shared,vercel.json,.github}/**/*"
+alwaysApply: false
+---
+
+# Security and privacy
+
+Canonical sources: `docs/policy/security.md`, `docs/security/threat-model.md`, and `docs/security/privacy-model.md`.
+
+- Treat text, filenames, options, headers, dependencies, and build data as untrusted.
+- Local inspect/clean/copy/text exports stay memory-only. Never persist/log/cache/track/place text in URLs, analytics, traces, error reports, storage, or service-worker queues.
+- Server document export requires explicit disclosure/action, strict same-origin JSON schema/method/origin/byte/scalar limits, timeout/abuse controls, in-memory generation, payload-free logs, and `no-store`.
+- Render text only as text; no `dangerouslySetInnerHTML`, Markdown/HTML parser, eval, external trackers/fonts/scripts, arbitrary URL fetch, or wildcard production CORS.
+- Filename/header/document builders prevent CRLF/path/traversal/reserved-name/active-content/remote-resource attacks; parse outputs in tests.
+- Maintain strict CSP and security headers. Service worker caches app-shell assets only and uses `NetworkOnly` for API/POST/export.
+- Review/lock/audit dependencies; SHA-pin Actions; verify Unicode/font hashes/licenses; generate SBOM.
+- Update threat model/data flow/risk/backlog/progress in the same change as every new input/output/dependency/API/cache/storage/permission/trust boundary.

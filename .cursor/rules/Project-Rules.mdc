@@ -1,0 +1,18 @@
+---
+description: Always-applied ClearGlyph execution, quality, privacy, and product-truth rules.
+alwaysApply: true
+---
+
+# ClearGlyph project rules
+
+Canonical source: `docs/policy/development-rules.md`.
+
+Before every work cycle, inspect Git, update/create the `CG-NNN` item in `docs/project/BACKLOG.md`, mark bounded work `IN_PROGRESS`, and append a start entry to `docs/project/PROGRESS_LOG.md`. During/after work, log meaningful progress/decisions/gates and immediately backlog all pending work. These actions are mandatory.
+
+ClearGlyph reveals literal hidden/unusual Unicode. Never claim AI authorship, provider/model attribution, or removal of statistical token watermarks. Follow `docs/product/copy-and-claims.md`.
+
+Use React + strict TypeScript/Vite and Python/FastAPI; local-first privacy; Vercel-ready PWA; mobile-first WCAG 2.2 AA; English default plus pt-BR/es; Sass/BEM; design-system-first components; pure tested rules; rigorous TSDoc/docstrings; zero errors.
+
+No `any`/type/lint/test bypass, skipped/fake tests, `dangerouslySetInnerHTML`, text persistence/logging/tracking/cache/URL, silent glyph loss, wildcard production CORS, or unreviewed active document content. A failed/timeout/OOM gate means incomplete work.
+
+Developer-facing repository content is English only. End-user text belongs in locale resources.

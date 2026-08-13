@@ -1,0 +1,17 @@
+---
+description: Canonical documentation, backlog, progress log, ADR, and English-language rules.
+globs: "{docs,.cursor,AGENTS.md,README.md}/**/*.{md,mdc}"
+alwaysApply: false
+---
+
+# Documentation and records
+
+Canonical sources: `docs/README.md` and `docs/policy/development-rules.md`.
+
+- Developer-facing repository content is English only. End-user locale resources are the exception.
+- Update `docs/project/BACKLOG.md` before work and `docs/project/PROGRESS_LOG.md` after every meaningful step/decision/gate/blocker. Never silently rewrite history.
+- Add all pending work immediately; `DONE` requires acceptance evidence. Blocked/WONT_DO require reason and unblocking/decision.
+- Add every new document to `docs/README.md`; keep relative links valid and run docs verification.
+- Behavior, architecture, threat model/data flow, component docs/Storybook, i18n, tests, performance, risk, and release docs change together.
+- Material decisions use ADRs with options/consequences/security/privacy/accessibility/performance/verification.
+- Agent/Cursor rules summarize and link canonical docs; fix drift in the same change.

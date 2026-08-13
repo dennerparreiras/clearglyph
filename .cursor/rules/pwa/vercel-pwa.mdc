@@ -1,0 +1,17 @@
+---
+description: PWA offline/cache/update and Vercel deployment/runtime rules.
+globs: "{apps/web,api,vercel.json}/**/*"
+alwaysApply: false
+---
+
+# PWA and Vercel
+
+Canonical sources: `docs/architecture/pwa-and-offline.md` and `docs/architecture/vercel-deployment.md`.
+
+- PWA precaches versioned app-shell assets only. API/POST/DOCX/PDF are `NetworkOnly`; no text in cache/storage/background sync/logs.
+- Offline supports inspect/clean/copy and `.txt`/`.md`/`.mdc`; server formats are clearly unavailable. Test the production bundle.
+- Use a user-controlled update prompt; never silently reload an active text session or persist it to survive update.
+- Generate manifest/icons deterministically from supplied masters; preserve hashes and mask-safe source.
+- Vercel deploys Vite static output plus `api/index.py`; SPA routes never shadow `/api/*`; production API is same-origin.
+- Verify current runtime/limits at implementation time. Enforce stricter app byte/scalar/time/resource limits, stateless in-memory generation, exact config/security headers, and no secrets in `VITE_*`.
+- `vercel build`, preview routing/headers/log privacy/export, function bundle/cold-start, PWA install/offline/update/reconnect, and canary cache tests are mandatory.
